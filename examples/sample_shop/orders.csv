@@ -1,0 +1,1377 @@
+order_id,product_code,product_name,qty,ordered_at,price_each,customer_ref,ship_country
+ORD00001,MUG-01,Stoneware mug,3,2026-07-01 17:33,12.0,CU121,United Kingdom
+ORD00001,TEA-02,Green sencha 100g,2,2026-07-01 17:33,7.2,CU121,United Kingdom
+ORD00001,CAD-01,Tin caddy,2,2026-07-01 17:33,9.0,CU121,United Kingdom
+ORD00002,GFT-01,Tea gift box,2,2026-07-01 12:05,32.0,CU259,United Kingdom
+ORD00002,TEA-02,Green sencha 100g,2,2026-07-01 12:05,7.2,CU259,United Kingdom
+ORD00002,MUG-01,Stoneware mug,1,2026-07-01 12:05,12.0,CU259,United Kingdom
+ORD00003,MUG-01,Stoneware mug,2,2026-07-01 19:00,12.0,CU229,United Kingdom
+R00003,MUG-01,Stoneware mug,-2,2026-07-03 19:00,12.0,CU229,United Kingdom
+ORD00003,MUG-02,Travel mug,1,2026-07-01 19:00,18.5,CU229,United Kingdom
+ORD00004,MUG-01,Stoneware mug,2,2026-07-01 16:18,12.0,CU255,United Kingdom
+ORD00004,TEA-01,Earl Grey loose tea 100g,1,2026-07-01 16:18,6.5,CU255,United Kingdom
+ORD00004,MUG-02,Travel mug,1,2026-07-01 16:18,18.5,CU255,United Kingdom
+ORD00005,MUG-01,Stoneware mug,2,2026-07-01 08:30,12.0,CU181,United Kingdom
+ORD00005,TEA-02,Green sencha 100g,3,2026-07-01 08:30,7.2,CU181,United Kingdom
+ORD00005,TEA-01,Earl Grey loose tea 100g,2,2026-07-01 08:30,6.5,CU181,United Kingdom
+ORD00006,TEA-02,Green sencha 100g,2,2026-07-01 12:39,7.2,CU205,United Kingdom
+ORD00007,POT-01,Glass teapot 1L,2,2026-07-01 12:42,24.0,CU230,France
+ORD00007,MUG-02,Travel mug,3,2026-07-01 12:42,18.5,CU230,France
+ORD00008,CAD-01,Tin caddy,1,2026-07-02 13:47,9.0,CU124,Ireland
+ORD00008,MUG-02,Travel mug,3,2026-07-02 13:47,18.5,CU124,Ireland
+ORD00008,GFT-01,Tea gift box,3,2026-07-02 13:47,32.0,CU124,Ireland
+ORD00009,TEA-01,Earl Grey loose tea 100g,3,2026-07-02 18:36,6.5,CU160,United Kingdom
+ORD00009,MUG-02,Travel mug,2,2026-07-02 18:36,18.5,CU160,United Kingdom
+ORD00010,MUG-02,Travel mug,1,2026-07-02 18:30,18.5,CU255,United Kingdom
+ORD00010,MUG-01,Stoneware mug,1,2026-07-02 18:30,12.0,CU255,United Kingdom
+ORD00010,GFT-01,Tea gift box,3,2026-07-02 18:30,32.0,CU255,United Kingdom
+ORD00011,POT-01,Glass teapot 1L,3,2026-07-02 16:44,24.0,CU119,United Kingdom
+ORD00011,TEA-01,Earl Grey loose tea 100g,1,2026-07-02 16:44,6.5,CU119,United Kingdom
+ORD00012,MUG-02,Travel mug,3,2026-07-02 18:50,18.5,CU194,United Kingdom
+ORD00012,GFT-01,Tea gift box,2,2026-07-02 18:50,32.0,CU194,United Kingdom
+R00012,GFT-01,Tea gift box,-2,2026-07-04 18:50,32.0,CU194,United Kingdom
+ORD00013,MUG-02,Travel mug,3,2026-07-02 16:55,18.5,CU249,United Kingdom
+R00013,MUG-02,Travel mug,-3,2026-07-04 16:55,18.5,CU249,United Kingdom
+ORD00013,GFT-01,Tea gift box,3,2026-07-02 16:55,32.0,CU249,United Kingdom
+ORD00013,TEA-01,Earl Grey loose tea 100g,2,2026-07-02 16:55,6.5,CU249,United Kingdom
+ORD00014,TEA-02,Green sencha 100g,3,2026-07-02 16:42,7.2,CU113,United Kingdom
+ORD00015,CAD-01,Tin caddy,1,2026-07-02 11:43,9.0,CU158,United Kingdom
+ORD00015,INF-01,Steel infuser,1,2026-07-02 11:43,4.5,CU158,United Kingdom
+ORD00015,POT-01,Glass teapot 1L,2,2026-07-02 11:43,24.0,CU158,United Kingdom
+ORD00016,GFT-01,Tea gift box,3,2026-07-02 14:15,32.0,CU252,Ireland
+ORD00016,POT-01,Glass teapot 1L,3,2026-07-02 14:15,24.0,CU252,Ireland
+ORD00016,CAD-01,Tin caddy,1,2026-07-02 14:15,9.0,CU252,Ireland
+ORD00017,CAD-01,Tin caddy,2,2026-07-03 11:35,9.0,CU110,United Kingdom
+ORD00017,INF-01,Steel infuser,1,2026-07-03 11:35,4.5,CU110,United Kingdom
+ORD00017,POT-01,Glass teapot 1L,2,2026-07-03 11:35,24.0,CU110,United Kingdom
+ORD00018,INF-01,Steel infuser,2,2026-07-03 19:32,4.5,CU120,United Kingdom
+ORD00019,TEA-01,Earl Grey loose tea 100g,3,2026-07-03 16:07,6.5,CU201,United Kingdom
+ORD00019,GFT-01,Tea gift box,3,2026-07-03 16:07,32.0,CU201,United Kingdom
+ORD00020,MUG-02,Travel mug,1,2026-07-03 16:53,18.5,CU118,Ireland
+ORD00020,INF-01,Steel infuser,2,2026-07-03 16:53,4.5,CU118,Ireland
+ORD00020,GFT-01,Tea gift box,1,2026-07-03 16:53,32.0,CU118,Ireland
+ORD00021,TEA-01,Earl Grey loose tea 100g,1,2026-07-03 10:15,6.5,CU251,United Kingdom
+ORD00022,MUG-02,Travel mug,1,2026-07-03 09:03,18.5,CU194,United Kingdom
+ORD00023,POT-01,Glass teapot 1L,1,2026-07-03 14:27,24.0,CU237,Ireland
+ORD00023,TEA-02,Green sencha 100g,1,2026-07-03 14:27,7.2,CU237,Ireland
+ORD00024,CAD-01,Tin caddy,3,2026-07-03 17:37,9.0,CU137,France
+ORD00024,INF-01,Steel infuser,1,2026-07-03 17:37,4.5,CU137,France
+ORD00024,TEA-01,Earl Grey loose tea 100g,1,2026-07-03 17:37,6.5,CU137,France
+ORD00025,TEA-02,Green sencha 100g,3,2026-07-03 13:13,7.2,CU227,Ireland
+ORD00025,TEA-01,Earl Grey loose tea 100g,2,2026-07-03 13:13,6.5,CU227,Ireland
+ORD00025,GFT-01,Tea gift box,2,2026-07-03 13:13,32.0,CU227,Ireland
+ORD00026,INF-01,Steel infuser,3,2026-07-03 09:09,4.5,CU227,United Kingdom
+ORD00027,GFT-01,Tea gift box,1,2026-07-03 09:00,32.0,CU231,United Kingdom
+R00027,GFT-01,Tea gift box,-1,2026-07-05 09:00,32.0,CU231,United Kingdom
+ORD00027,TEA-02,Green sencha 100g,2,2026-07-03 09:00,7.2,CU231,United Kingdom
+ORD00027,MUG-02,Travel mug,2,2026-07-03 09:00,18.5,CU231,United Kingdom
+ORD00028,INF-01,Steel infuser,3,2026-07-04 12:34,4.5,CU194,United Kingdom
+ORD00029,MUG-01,Stoneware mug,1,2026-07-04 15:57,12.0,CU232,United Kingdom
+ORD00029,TEA-02,Green sencha 100g,3,2026-07-04 15:57,7.2,CU232,United Kingdom
+ORD00030,MUG-01,Stoneware mug,1,2026-07-04 17:16,12.0,CU173,United Kingdom
+ORD00030,GFT-01,Tea gift box,3,2026-07-04 17:16,32.0,CU173,United Kingdom
+ORD00031,INF-01,Steel infuser,3,2026-07-04 15:41,4.5,CU120,United Kingdom
+ORD00032,GFT-01,Tea gift box,1,2026-07-04 11:40,32.0,CU234,Ireland
+ORD00032,POT-01,Glass teapot 1L,2,2026-07-04 11:40,24.0,CU234,Ireland
+ORD00033,INF-01,Steel infuser,2,2026-07-06 11:11,4.5,CU144,United Kingdom
+ORD00034,POT-01,Glass teapot 1L,3,2026-07-06 08:39,24.0,CU243,United Kingdom
+ORD00034,MUG-01,Stoneware mug,3,2026-07-06 08:39,12.0,CU243,United Kingdom
+ORD00034,TEA-02,Green sencha 100g,3,2026-07-06 08:39,7.2,CU243,United Kingdom
+ORD00035,CAD-01,Tin caddy,1,2026-07-06 15:41,9.0,CU149,United Kingdom
+ORD00035,GFT-01,Tea gift box,2,2026-07-06 15:41,32.0,CU149,United Kingdom
+ORD00035,POT-01,Glass teapot 1L,2,2026-07-06 15:41,24.0,CU149,United Kingdom
+ORD00036,POT-01,Glass teapot 1L,3,2026-07-06 09:14,24.0,CU105,United Kingdom
+ORD00036,GFT-01,Tea gift box,1,2026-07-06 09:14,32.0,CU105,United Kingdom
+ORD00037,TEA-01,Earl Grey loose tea 100g,3,2026-07-06 17:31,6.5,CU232,United Kingdom
+ORD00038,MUG-01,Stoneware mug,2,2026-07-06 09:46,12.0,CU120,United Kingdom
+ORD00038,CAD-01,Tin caddy,1,2026-07-06 09:46,9.0,CU120,United Kingdom
+ORD00038,POT-01,Glass teapot 1L,1,2026-07-06 09:46,24.0,CU120,United Kingdom
+ORD00039,INF-01,Steel infuser,1,2026-07-06 19:07,4.5,CU128,United Kingdom
+ORD00039,TEA-02,Green sencha 100g,1,2026-07-06 19:07,7.2,CU128,United Kingdom
+ORD00039,MUG-02,Travel mug,1,2026-07-06 19:07,18.5,CU128,United Kingdom
+ORD00040,TEA-02,Green sencha 100g,3,2026-07-06 11:45,7.2,CU117,United Kingdom
+ORD00040,INF-01,Steel infuser,1,2026-07-06 11:45,4.5,CU117,United Kingdom
+ORD00041,MUG-02,Travel mug,3,2026-07-06 18:59,18.5,CU140,United Kingdom
+ORD00042,TEA-01,Earl Grey loose tea 100g,1,2026-07-06 19:50,6.5,CU136,United Kingdom
+ORD00042,INF-01,Steel infuser,2,2026-07-06 19:50,4.5,CU136,United Kingdom
+ORD00043,TEA-02,Green sencha 100g,3,2026-07-07 14:31,7.2,CU177,United Kingdom
+ORD00043,GFT-01,Tea gift box,3,2026-07-07 14:31,32.0,CU177,United Kingdom
+ORD00043,INF-01,Steel infuser,2,2026-07-07 14:31,4.5,CU177,United Kingdom
+ORD00044,CAD-01,Tin caddy,2,2026-07-07 08:29,9.0,CU226,United Kingdom
+ORD00044,POT-01,Glass teapot 1L,1,2026-07-07 08:29,24.0,CU226,United Kingdom
+ORD00045,CAD-01,Tin caddy,3,2026-07-07 17:07,9.0,CU116,Ireland
+ORD00045,INF-01,Steel infuser,3,2026-07-07 17:07,4.5,CU116,Ireland
+ORD00045,POT-01,Glass teapot 1L,1,2026-07-07 17:07,24.0,CU116,Ireland
+ORD00046,CAD-01,Tin caddy,3,2026-07-07 12:43,9.0,CU126,United Kingdom
+ORD00046,POT-01,Glass teapot 1L,1,2026-07-07 12:43,24.0,CU126,United Kingdom
+ORD00046,INF-01,Steel infuser,2,2026-07-07 12:43,4.5,CU126,United Kingdom
+ORD00047,MUG-01,Stoneware mug,2,2026-07-07 14:54,12.0,CU161,Ireland
+ORD00048,CAD-01,Tin caddy,3,2026-07-07 17:49,9.0,CU228,United Kingdom
+ORD00048,TEA-02,Green sencha 100g,3,2026-07-07 17:49,7.2,CU228,United Kingdom
+ORD00048,MUG-02,Travel mug,2,2026-07-07 17:49,18.5,CU228,United Kingdom
+ORD00049,TEA-01,Earl Grey loose tea 100g,3,2026-07-07 14:37,6.5,CU106,United Kingdom
+R00049,TEA-01,Earl Grey loose tea 100g,-3,2026-07-09 14:37,6.5,CU106,United Kingdom
+ORD00050,CAD-01,Tin caddy,3,2026-07-07 17:09,9.0,CU216,France
+ORD00050,MUG-02,Travel mug,3,2026-07-07 17:09,18.5,CU216,France
+ORD00051,TEA-01,Earl Grey loose tea 100g,1,2026-07-07 12:49,6.5,CU216,United Kingdom
+ORD00051,CAD-01,Tin caddy,1,2026-07-07 12:49,9.0,CU216,United Kingdom
+ORD00052,TEA-02,Green sencha 100g,1,2026-07-07 17:29,7.2,CU200,United Kingdom
+ORD00052,MUG-01,Stoneware mug,2,2026-07-07 17:29,12.0,CU200,United Kingdom
+ORD00053,MUG-02,Travel mug,2,2026-07-07 19:11,18.5,CU131,United Kingdom
+ORD00053,TEA-01,Earl Grey loose tea 100g,1,2026-07-07 19:11,6.5,CU131,United Kingdom
+ORD00053,CAD-01,Tin caddy,3,2026-07-07 19:11,9.0,CU131,United Kingdom
+ORD00054,INF-01,Steel infuser,3,2026-07-08 08:24,4.5,CU243,United Kingdom
+ORD00054,POT-01,Glass teapot 1L,2,2026-07-08 08:24,24.0,CU243,United Kingdom
+ORD00054,MUG-01,Stoneware mug,2,2026-07-08 08:24,12.0,CU243,United Kingdom
+ORD00055,TEA-02,Green sencha 100g,2,2026-07-08 15:38,7.2,CU167,United Kingdom
+ORD00056,MUG-01,Stoneware mug,1,2026-07-08 12:13,12.0,CU181,United Kingdom
+ORD00056,TEA-02,Green sencha 100g,3,2026-07-08 12:13,7.2,CU181,United Kingdom
+ORD00056,POT-01,Glass teapot 1L,1,2026-07-08 12:13,24.0,CU181,United Kingdom
+ORD00057,TEA-02,Green sencha 100g,3,2026-07-08 09:34,7.2,CU241,United Kingdom
+ORD00058,MUG-01,Stoneware mug,1,2026-07-08 13:56,12.0,CU186,United Kingdom
+ORD00058,GFT-01,Tea gift box,2,2026-07-08 13:56,32.0,CU186,United Kingdom
+ORD00058,TEA-02,Green sencha 100g,3,2026-07-08 13:56,7.2,CU186,United Kingdom
+ORD00059,POT-01,Glass teapot 1L,3,2026-07-08 14:22,24.0,CU159,United Kingdom
+ORD00060,MUG-02,Travel mug,1,2026-07-08 08:40,18.5,CU181,United Kingdom
+ORD00060,INF-01,Steel infuser,1,2026-07-08 08:40,4.5,CU181,United Kingdom
+ORD00061,INF-01,Steel infuser,3,2026-07-08 15:43,4.5,CU158,United Kingdom
+ORD00062,CAD-01,Tin caddy,3,2026-07-08 18:37,9.0,CU141,United Kingdom
+ORD00062,TEA-02,Green sencha 100g,3,2026-07-08 18:37,7.2,CU141,United Kingdom
+ORD00063,CAD-01,Tin caddy,3,2026-07-08 15:41,9.0,CU148,United Kingdom
+ORD00063,GFT-01,Tea gift box,1,2026-07-08 15:41,32.0,CU148,United Kingdom
+ORD00064,CAD-01,Tin caddy,2,2026-07-08 12:32,9.0,CU121,United Kingdom
+ORD00064,INF-01,Steel infuser,3,2026-07-08 12:32,4.5,CU121,United Kingdom
+ORD00065,CAD-01,Tin caddy,2,2026-07-08 10:36,9.0,CU222,United Kingdom
+ORD00066,INF-01,Steel infuser,2,2026-07-08 09:42,4.5,CU111,United Kingdom
+ORD00067,GFT-01,Tea gift box,3,2026-07-08 19:19,32.0,CU121,United Kingdom
+R00067,GFT-01,Tea gift box,-3,2026-07-10 19:19,32.0,CU121,United Kingdom
+ORD00068,POT-01,Glass teapot 1L,1,2026-07-09 09:57,24.0,CU126,United Kingdom
+ORD00068,TEA-02,Green sencha 100g,2,2026-07-09 09:57,7.2,CU126,United Kingdom
+ORD00068,MUG-02,Travel mug,3,2026-07-09 09:57,18.5,CU126,United Kingdom
+ORD00069,TEA-02,Green sencha 100g,2,2026-07-09 15:02,7.2,CU125,Ireland
+ORD00069,CAD-01,Tin caddy,3,2026-07-09 15:02,9.0,CU125,Ireland
+ORD00069,TEA-01,Earl Grey loose tea 100g,1,2026-07-09 15:02,6.5,CU125,Ireland
+ORD00070,TEA-01,Earl Grey loose tea 100g,3,2026-07-09 09:22,6.5,CU123,United Kingdom
+ORD00071,INF-01,Steel infuser,3,2026-07-09 12:30,4.5,CU232,France
+ORD00071,CAD-01,Tin caddy,1,2026-07-09 12:30,9.0,CU232,France
+ORD00072,MUG-01,Stoneware mug,1,2026-07-10 14:38,12.0,CU252,United Kingdom
+ORD00073,GFT-01,Tea gift box,2,2026-07-10 19:08,32.0,CU188,United Kingdom
+ORD00073,INF-01,Steel infuser,3,2026-07-10 19:08,4.5,CU188,United Kingdom
+R00073,INF-01,Steel infuser,-3,2026-07-12 19:08,4.5,CU188,United Kingdom
+ORD00074,TEA-02,Green sencha 100g,1,2026-07-10 17:26,7.2,CU114,United Kingdom
+ORD00075,GFT-01,Tea gift box,3,2026-07-10 10:44,32.0,CU227,United Kingdom
+ORD00076,GFT-01,Tea gift box,2,2026-07-10 16:25,32.0,CU214,United Kingdom
+ORD00077,TEA-02,Green sencha 100g,1,2026-07-10 14:51,7.2,CU118,United Kingdom
+ORD00077,GFT-01,Tea gift box,3,2026-07-10 14:51,32.0,CU118,United Kingdom
+ORD00078,MUG-01,Stoneware mug,3,2026-07-10 14:59,12.0,CU222,United Kingdom
+ORD00078,MUG-02,Travel mug,3,2026-07-10 14:59,18.5,CU222,United Kingdom
+ORD00079,INF-01,Steel infuser,3,2026-07-10 10:02,4.5,CU221,United Kingdom
+ORD00079,MUG-02,Travel mug,1,2026-07-10 10:02,18.5,CU221,United Kingdom
+ORD00080,CAD-01,Tin caddy,3,2026-07-10 10:44,9.0,CU104,United Kingdom
+ORD00081,TEA-02,Green sencha 100g,3,2026-07-11 10:38,7.2,CU233,United Kingdom
+ORD00082,GFT-01,Tea gift box,2,2026-07-11 12:17,32.0,CU110,United Kingdom
+ORD00082,POT-01,Glass teapot 1L,2,2026-07-11 12:17,24.0,CU110,United Kingdom
+ORD00082,INF-01,Steel infuser,1,2026-07-11 12:17,4.5,CU110,United Kingdom
+ORD00083,TEA-01,Earl Grey loose tea 100g,2,2026-07-11 13:41,6.5,CU231,Ireland
+ORD00083,GFT-01,Tea gift box,3,2026-07-11 13:41,32.0,CU231,Ireland
+R00083,GFT-01,Tea gift box,-3,2026-07-13 13:41,32.0,CU231,Ireland
+ORD00084,GFT-01,Tea gift box,2,2026-07-11 14:15,32.0,CU178,United Kingdom
+ORD00084,INF-01,Steel infuser,1,2026-07-11 14:15,4.5,CU178,United Kingdom
+ORD00085,MUG-01,Stoneware mug,1,2026-07-11 13:26,12.0,CU256,France
+ORD00085,TEA-02,Green sencha 100g,1,2026-07-11 13:26,7.2,CU256,France
+ORD00085,TEA-01,Earl Grey loose tea 100g,1,2026-07-11 13:26,6.5,CU256,France
+ORD00086,CAD-01,Tin caddy,2,2026-07-13 17:54,9.0,CU252,United Kingdom
+ORD00086,INF-01,Steel infuser,3,2026-07-13 17:54,4.5,CU252,United Kingdom
+ORD00087,TEA-02,Green sencha 100g,3,2026-07-13 10:05,7.2,CU159,United Kingdom
+ORD00087,TEA-01,Earl Grey loose tea 100g,2,2026-07-13 10:05,6.5,CU159,United Kingdom
+ORD00088,INF-01,Steel infuser,1,2026-07-13 15:14,4.5,CU116,United Kingdom
+ORD00088,GFT-01,Tea gift box,2,2026-07-13 15:14,32.0,CU116,United Kingdom
+ORD00088,TEA-02,Green sencha 100g,2,2026-07-13 15:14,7.2,CU116,United Kingdom
+ORD00089,INF-01,Steel infuser,3,2026-07-13 10:03,4.5,CU225,United Kingdom
+ORD00089,MUG-02,Travel mug,1,2026-07-13 10:03,18.5,CU225,United Kingdom
+ORD00089,POT-01,Glass teapot 1L,3,2026-07-13 10:03,24.0,CU225,United Kingdom
+ORD00090,CAD-01,Tin caddy,3,2026-07-13 11:08,9.0,CU220,Ireland
+R00090,CAD-01,Tin caddy,-3,2026-07-15 11:08,9.0,CU220,Ireland
+ORD00091,MUG-02,Travel mug,1,2026-07-13 18:27,18.5,CU177,United Kingdom
+ORD00091,POT-01,Glass teapot 1L,2,2026-07-13 18:27,24.0,CU177,United Kingdom
+ORD00092,CAD-01,Tin caddy,1,2026-07-13 11:24,9.0,CU131,United Kingdom
+ORD00092,TEA-02,Green sencha 100g,2,2026-07-13 11:24,7.2,CU131,United Kingdom
+ORD00092,GFT-01,Tea gift box,2,2026-07-13 11:24,32.0,CU131,United Kingdom
+ORD00093,TEA-02,Green sencha 100g,2,2026-07-13 17:16,7.2,CU105,United Kingdom
+ORD00094,MUG-02,Travel mug,1,2026-07-13 12:52,18.5,CU238,Ireland
+ORD00094,GFT-01,Tea gift box,3,2026-07-13 12:52,32.0,CU238,Ireland
+ORD00095,INF-01,Steel infuser,3,2026-07-13 13:15,4.5,CU255,United Kingdom
+ORD00095,TEA-02,Green sencha 100g,2,2026-07-13 13:15,7.2,CU255,United Kingdom
+ORD00095,POT-01,Glass teapot 1L,1,2026-07-13 13:15,24.0,CU255,United Kingdom
+ORD00096,INF-01,Steel infuser,1,2026-07-13 19:45,4.5,CU211,Ireland
+ORD00097,GFT-01,Tea gift box,3,2026-07-13 19:15,32.0,CU107,United Kingdom
+ORD00097,MUG-01,Stoneware mug,1,2026-07-13 19:15,12.0,CU107,United Kingdom
+ORD00098,TEA-02,Green sencha 100g,1,2026-07-14 17:04,7.2,CU134,United Kingdom
+ORD00098,MUG-02,Travel mug,2,2026-07-14 17:04,18.5,CU134,United Kingdom
+ORD00099,POT-01,Glass teapot 1L,2,2026-07-14 17:02,24.0,CU233,United Kingdom
+ORD00099,MUG-01,Stoneware mug,1,2026-07-14 17:02,12.0,CU233,United Kingdom
+ORD00100,CAD-01,Tin caddy,3,2026-07-14 11:38,9.0,CU169,United Kingdom
+ORD00100,MUG-02,Travel mug,1,2026-07-14 11:38,18.5,CU169,United Kingdom
+ORD00100,MUG-01,Stoneware mug,1,2026-07-14 11:38,12.0,CU169,United Kingdom
+ORD00101,INF-01,Steel infuser,2,2026-07-14 15:54,4.5,CU221,United Kingdom
+ORD00102,INF-01,Steel infuser,1,2026-07-14 11:02,4.5,CU249,United Kingdom
+ORD00102,MUG-02,Travel mug,3,2026-07-14 11:02,18.5,CU249,United Kingdom
+ORD00102,POT-01,Glass teapot 1L,1,2026-07-14 11:02,24.0,CU249,United Kingdom
+ORD00103,CAD-01,Tin caddy,3,2026-07-14 10:16,9.0,CU132,United Kingdom
+ORD00103,MUG-02,Travel mug,3,2026-07-14 10:16,18.5,CU132,United Kingdom
+ORD00103,MUG-01,Stoneware mug,1,2026-07-14 10:16,12.0,CU132,United Kingdom
+ORD00104,CAD-01,Tin caddy,2,2026-07-14 16:25,9.0,CU144,United Kingdom
+ORD00104,MUG-01,Stoneware mug,1,2026-07-14 16:25,12.0,CU144,United Kingdom
+ORD00105,POT-01,Glass teapot 1L,1,2026-07-14 10:25,24.0,CU219,United Kingdom
+ORD00105,TEA-01,Earl Grey loose tea 100g,3,2026-07-14 10:25,6.5,CU219,United Kingdom
+ORD00106,TEA-02,Green sencha 100g,2,2026-07-14 16:30,7.2,CU193,United Kingdom
+ORD00106,MUG-02,Travel mug,3,2026-07-14 16:30,18.5,CU193,United Kingdom
+ORD00107,GFT-01,Tea gift box,3,2026-07-14 11:48,32.0,CU239,United Kingdom
+ORD00107,TEA-01,Earl Grey loose tea 100g,2,2026-07-14 11:48,6.5,CU239,United Kingdom
+ORD00107,TEA-02,Green sencha 100g,3,2026-07-14 11:48,7.2,CU239,United Kingdom
+ORD00108,INF-01,Steel infuser,3,2026-07-14 10:10,4.5,CU244,United Kingdom
+ORD00109,TEA-01,Earl Grey loose tea 100g,3,2026-07-14 14:33,6.5,CU118,United Kingdom
+ORD00110,CAD-01,Tin caddy,1,2026-07-14 16:55,9.0,CU141,France
+ORD00110,INF-01,Steel infuser,1,2026-07-14 16:55,4.5,CU141,France
+ORD00110,POT-01,Glass teapot 1L,1,2026-07-14 16:55,24.0,CU141,France
+ORD00111,MUG-02,Travel mug,2,2026-07-14 17:44,18.5,CU228,United Kingdom
+ORD00112,INF-01,Steel infuser,2,2026-07-14 11:49,4.5,CU128,Ireland
+ORD00112,TEA-02,Green sencha 100g,2,2026-07-14 11:49,7.2,CU128,Ireland
+R00112,TEA-02,Green sencha 100g,-2,2026-07-16 11:49,7.2,CU128,Ireland
+ORD00112,CAD-01,Tin caddy,2,2026-07-14 11:49,9.0,CU128,Ireland
+ORD00113,MUG-02,Travel mug,3,2026-07-14 10:23,18.5,CU230,United Kingdom
+ORD00113,POT-01,Glass teapot 1L,1,2026-07-14 10:23,24.0,CU230,United Kingdom
+ORD00113,GFT-01,Tea gift box,2,2026-07-14 10:23,32.0,CU230,United Kingdom
+ORD00114,INF-01,Steel infuser,2,2026-07-14 12:47,4.5,CU180,United Kingdom
+ORD00114,GFT-01,Tea gift box,2,2026-07-14 12:47,32.0,CU180,United Kingdom
+ORD00114,POT-01,Glass teapot 1L,2,2026-07-14 12:47,24.0,CU180,United Kingdom
+ORD00115,MUG-02,Travel mug,2,2026-07-15 16:22,18.5,CU169,United Kingdom
+ORD00116,INF-01,Steel infuser,1,2026-07-15 12:42,4.5,CU256,United Kingdom
+ORD00116,TEA-02,Green sencha 100g,3,2026-07-15 12:42,7.2,CU256,United Kingdom
+ORD00117,GFT-01,Tea gift box,2,2026-07-15 18:35,32.0,CU102,United Kingdom
+ORD00117,MUG-01,Stoneware mug,2,2026-07-15 18:35,12.0,CU102,United Kingdom
+ORD00118,POT-01,Glass teapot 1L,1,2026-07-15 16:44,24.0,CU245,United Kingdom
+ORD00118,GFT-01,Tea gift box,2,2026-07-15 16:44,32.0,CU245,United Kingdom
+ORD00119,TEA-02,Green sencha 100g,1,2026-07-15 14:45,7.2,CU145,United Kingdom
+ORD00119,CAD-01,Tin caddy,3,2026-07-15 14:45,9.0,CU145,United Kingdom
+ORD00120,POT-01,Glass teapot 1L,1,2026-07-15 17:58,24.0,CU186,United Kingdom
+ORD00121,CAD-01,Tin caddy,2,2026-07-15 09:10,9.0,CU110,United Kingdom
+ORD00122,TEA-02,Green sencha 100g,3,2026-07-15 17:41,7.2,CU256,Ireland
+ORD00123,POT-01,Glass teapot 1L,2,2026-07-15 18:25,24.0,CU200,Ireland
+ORD00124,CAD-01,Tin caddy,1,2026-07-16 16:55,9.0,CU183,United Kingdom
+ORD00125,INF-01,Steel infuser,3,2026-07-16 13:04,4.5,CU140,United Kingdom
+ORD00125,TEA-02,Green sencha 100g,2,2026-07-16 13:04,7.2,CU140,United Kingdom
+ORD00125,GFT-01,Tea gift box,3,2026-07-16 13:04,32.0,CU140,United Kingdom
+ORD00126,CAD-01,Tin caddy,3,2026-07-16 15:26,9.0,CU139,United Kingdom
+ORD00126,MUG-01,Stoneware mug,3,2026-07-16 15:26,12.0,CU139,United Kingdom
+ORD00126,GFT-01,Tea gift box,1,2026-07-16 15:26,32.0,CU139,United Kingdom
+ORD00127,POT-01,Glass teapot 1L,3,2026-07-16 08:20,24.0,CU144,United Kingdom
+ORD00127,GFT-01,Tea gift box,1,2026-07-16 08:20,32.0,CU144,United Kingdom
+ORD00128,MUG-01,Stoneware mug,2,2026-07-16 13:39,12.0,CU186,United Kingdom
+ORD00129,TEA-02,Green sencha 100g,2,2026-07-16 13:08,7.2,CU117,Ireland
+ORD00129,MUG-02,Travel mug,1,2026-07-16 13:08,18.5,CU117,Ireland
+ORD00130,INF-01,Steel infuser,2,2026-07-16 17:45,4.5,CU168,United Kingdom
+ORD00130,TEA-01,Earl Grey loose tea 100g,2,2026-07-16 17:45,6.5,CU168,United Kingdom
+ORD00131,POT-01,Glass teapot 1L,3,2026-07-17 18:46,24.0,CU217,United Kingdom
+ORD00131,CAD-01,Tin caddy,1,2026-07-17 18:46,9.0,CU217,United Kingdom
+ORD00132,TEA-01,Earl Grey loose tea 100g,2,2026-07-17 18:56,6.5,CU259,United Kingdom
+ORD00132,MUG-01,Stoneware mug,2,2026-07-17 18:56,12.0,CU259,United Kingdom
+ORD00133,CAD-01,Tin caddy,2,2026-07-17 10:06,9.0,CU158,United Kingdom
+R00133,CAD-01,Tin caddy,-2,2026-07-19 10:06,9.0,CU158,United Kingdom
+ORD00133,GFT-01,Tea gift box,3,2026-07-17 10:06,32.0,CU158,United Kingdom
+ORD00133,MUG-02,Travel mug,2,2026-07-17 10:06,18.5,CU158,United Kingdom
+ORD00134,MUG-01,Stoneware mug,1,2026-07-17 18:26,12.0,CU169,United Kingdom
+ORD00135,MUG-01,Stoneware mug,1,2026-07-17 19:41,12.0,CU224,Ireland
+ORD00136,MUG-02,Travel mug,3,2026-07-17 13:23,18.5,CU193,United Kingdom
+ORD00136,TEA-01,Earl Grey loose tea 100g,3,2026-07-17 13:23,6.5,CU193,United Kingdom
+ORD00136,MUG-01,Stoneware mug,3,2026-07-17 13:23,12.0,CU193,United Kingdom
+ORD00137,TEA-01,Earl Grey loose tea 100g,2,2026-07-17 08:28,6.5,CU194,United Kingdom
+ORD00137,POT-01,Glass teapot 1L,3,2026-07-17 08:28,24.0,CU194,United Kingdom
+ORD00137,MUG-01,Stoneware mug,3,2026-07-17 08:28,12.0,CU194,United Kingdom
+ORD00138,MUG-01,Stoneware mug,3,2026-07-17 16:35,12.0,CU115,United Kingdom
+ORD00139,TEA-01,Earl Grey loose tea 100g,2,2026-07-17 10:28,6.5,CU151,United Kingdom
+ORD00139,MUG-02,Travel mug,1,2026-07-17 10:28,18.5,CU151,United Kingdom
+ORD00139,INF-01,Steel infuser,2,2026-07-17 10:28,4.5,CU151,United Kingdom
+ORD00140,TEA-01,Earl Grey loose tea 100g,3,2026-07-17 15:51,6.5,CU108,United Kingdom
+ORD00140,MUG-02,Travel mug,2,2026-07-17 15:51,18.5,CU108,United Kingdom
+ORD00140,GFT-01,Tea gift box,2,2026-07-17 15:51,32.0,CU108,United Kingdom
+ORD00141,CAD-01,Tin caddy,2,2026-07-17 09:17,9.0,CU161,United Kingdom
+ORD00141,MUG-02,Travel mug,1,2026-07-17 09:17,18.5,CU161,United Kingdom
+ORD00141,MUG-01,Stoneware mug,3,2026-07-17 09:17,12.0,CU161,United Kingdom
+ORD00142,TEA-01,Earl Grey loose tea 100g,1,2026-07-17 13:49,6.5,CU116,France
+ORD00142,TEA-02,Green sencha 100g,3,2026-07-17 13:49,7.2,CU116,France
+ORD00143,TEA-02,Green sencha 100g,2,2026-07-17 15:18,7.2,CU116,United Kingdom
+ORD00143,GFT-01,Tea gift box,3,2026-07-17 15:18,32.0,CU116,United Kingdom
+ORD00143,TEA-01,Earl Grey loose tea 100g,1,2026-07-17 15:18,6.5,CU116,United Kingdom
+ORD00144,MUG-02,Travel mug,2,2026-07-17 13:39,18.5,CU120,United Kingdom
+ORD00145,MUG-02,Travel mug,3,2026-07-18 14:07,18.5,CU255,Ireland
+ORD00146,CAD-01,Tin caddy,1,2026-07-18 09:30,9.0,CU141,United Kingdom
+ORD00146,GFT-01,Tea gift box,1,2026-07-18 09:30,32.0,CU141,United Kingdom
+ORD00146,TEA-01,Earl Grey loose tea 100g,1,2026-07-18 09:30,6.5,CU141,United Kingdom
+ORD00147,MUG-01,Stoneware mug,3,2026-07-18 19:14,12.0,CU242,United Kingdom
+ORD00147,TEA-01,Earl Grey loose tea 100g,3,2026-07-18 19:14,6.5,CU242,United Kingdom
+ORD00148,GFT-01,Tea gift box,2,2026-07-18 16:25,32.0,CU163,Ireland
+ORD00148,MUG-02,Travel mug,3,2026-07-18 16:25,18.5,CU163,Ireland
+ORD00149,INF-01,Steel infuser,3,2026-07-18 09:11,4.5,CU258,United Kingdom
+ORD00149,TEA-01,Earl Grey loose tea 100g,3,2026-07-18 09:11,6.5,CU258,United Kingdom
+ORD00150,GFT-01,Tea gift box,1,2026-07-18 19:22,32.0,CU234,United Kingdom
+ORD00150,CAD-01,Tin caddy,2,2026-07-18 19:22,9.0,CU234,United Kingdom
+ORD00151,TEA-01,Earl Grey loose tea 100g,3,2026-07-18 18:59,6.5,CU110,United Kingdom
+ORD00152,CAD-01,Tin caddy,2,2026-07-18 16:24,9.0,CU242,United Kingdom
+ORD00152,GFT-01,Tea gift box,1,2026-07-18 16:24,32.0,CU242,United Kingdom
+ORD00152,TEA-01,Earl Grey loose tea 100g,2,2026-07-18 16:24,6.5,CU242,United Kingdom
+ORD00153,MUG-01,Stoneware mug,3,2026-07-20 19:16,12.0,CU241,United Kingdom
+ORD00153,MUG-02,Travel mug,3,2026-07-20 19:16,18.5,CU241,United Kingdom
+ORD00154,INF-01,Steel infuser,3,2026-07-20 12:10,4.5,CU238,United Kingdom
+R00154,INF-01,Steel infuser,-3,2026-07-22 12:10,4.5,CU238,United Kingdom
+ORD00155,MUG-02,Travel mug,2,2026-07-20 09:23,18.5,CU255,United Kingdom
+ORD00156,INF-01,Steel infuser,2,2026-07-20 15:22,4.5,CU198,France
+ORD00156,POT-01,Glass teapot 1L,3,2026-07-20 15:22,24.0,CU198,France
+ORD00157,MUG-01,Stoneware mug,2,2026-07-20 12:23,12.0,CU221,United Kingdom
+ORD00157,TEA-02,Green sencha 100g,2,2026-07-20 12:23,7.2,CU221,United Kingdom
+ORD00157,CAD-01,Tin caddy,2,2026-07-20 12:23,9.0,CU221,United Kingdom
+ORD00158,INF-01,Steel infuser,2,2026-07-20 10:03,4.5,CU235,United Kingdom
+ORD00158,TEA-02,Green sencha 100g,3,2026-07-20 10:03,7.2,CU235,United Kingdom
+ORD00158,MUG-01,Stoneware mug,3,2026-07-20 10:03,12.0,CU235,United Kingdom
+ORD00159,INF-01,Steel infuser,1,2026-07-21 17:29,4.5,CU248,Ireland
+ORD00160,POT-01,Glass teapot 1L,2,2026-07-21 11:18,24.0,CU151,United Kingdom
+ORD00160,INF-01,Steel infuser,2,2026-07-21 11:18,4.5,CU151,United Kingdom
+ORD00161,GFT-01,Tea gift box,2,2026-07-21 09:22,32.0,CU136,United Kingdom
+ORD00161,TEA-02,Green sencha 100g,1,2026-07-21 09:22,7.2,CU136,United Kingdom
+ORD00161,MUG-01,Stoneware mug,3,2026-07-21 09:22,12.0,CU136,United Kingdom
+ORD00162,MUG-02,Travel mug,2,2026-07-21 17:15,18.5,CU109,United Kingdom
+ORD00162,POT-01,Glass teapot 1L,1,2026-07-21 17:15,24.0,CU109,United Kingdom
+ORD00163,INF-01,Steel infuser,3,2026-07-21 16:20,4.5,CU203,United Kingdom
+ORD00164,MUG-02,Travel mug,2,2026-07-21 15:23,18.5,CU161,United Kingdom
+R00164,MUG-02,Travel mug,-2,2026-07-23 15:23,18.5,CU161,United Kingdom
+ORD00164,TEA-01,Earl Grey loose tea 100g,1,2026-07-21 15:23,6.5,CU161,United Kingdom
+ORD00165,CAD-01,Tin caddy,2,2026-07-21 11:12,9.0,CU179,United Kingdom
+ORD00166,POT-01,Glass teapot 1L,2,2026-07-21 12:15,24.0,CU201,United Kingdom
+ORD00167,CAD-01,Tin caddy,1,2026-07-21 10:56,9.0,CU120,United Kingdom
+ORD00167,MUG-02,Travel mug,3,2026-07-21 10:56,18.5,CU120,United Kingdom
+ORD00168,INF-01,Steel infuser,1,2026-07-21 13:51,4.5,CU144,France
+ORD00168,GFT-01,Tea gift box,2,2026-07-21 13:51,32.0,CU144,France
+ORD00169,TEA-02,Green sencha 100g,3,2026-07-22 17:44,7.2,CU169,United Kingdom
+ORD00170,INF-01,Steel infuser,2,2026-07-22 17:34,4.5,CU249,United Kingdom
+ORD00171,POT-01,Glass teapot 1L,1,2026-07-22 10:26,24.0,CU207,United Kingdom
+ORD00171,INF-01,Steel infuser,1,2026-07-22 10:26,4.5,CU207,United Kingdom
+ORD00172,GFT-01,Tea gift box,2,2026-07-22 15:11,32.0,CU174,Ireland
+ORD00172,TEA-01,Earl Grey loose tea 100g,3,2026-07-22 15:11,6.5,CU174,Ireland
+ORD00172,CAD-01,Tin caddy,3,2026-07-22 15:11,9.0,CU174,Ireland
+ORD00173,MUG-01,Stoneware mug,1,2026-07-22 16:22,12.0,CU173,Ireland
+ORD00173,INF-01,Steel infuser,2,2026-07-22 16:22,4.5,CU173,Ireland
+ORD00174,MUG-01,Stoneware mug,2,2026-07-22 09:51,12.0,CU233,United Kingdom
+ORD00174,MUG-02,Travel mug,3,2026-07-22 09:51,18.5,CU233,United Kingdom
+ORD00174,GFT-01,Tea gift box,2,2026-07-22 09:51,32.0,CU233,United Kingdom
+ORD00175,TEA-01,Earl Grey loose tea 100g,1,2026-07-22 08:08,6.5,CU134,United Kingdom
+ORD00175,CAD-01,Tin caddy,3,2026-07-22 08:08,9.0,CU134,United Kingdom
+ORD00176,MUG-01,Stoneware mug,2,2026-07-22 15:00,12.0,CU238,United Kingdom
+ORD00176,POT-01,Glass teapot 1L,2,2026-07-22 15:00,24.0,CU238,United Kingdom
+ORD00177,MUG-01,Stoneware mug,3,2026-07-22 12:39,12.0,CU149,France
+ORD00177,TEA-02,Green sencha 100g,1,2026-07-22 12:39,7.2,CU149,France
+ORD00178,TEA-02,Green sencha 100g,1,2026-07-22 17:12,7.2,CU254,United Kingdom
+ORD00178,INF-01,Steel infuser,2,2026-07-22 17:12,4.5,CU254,United Kingdom
+ORD00179,CAD-01,Tin caddy,3,2026-07-22 14:37,9.0,CU155,France
+ORD00179,POT-01,Glass teapot 1L,3,2026-07-22 14:37,24.0,CU155,France
+ORD00180,CAD-01,Tin caddy,1,2026-07-22 19:49,9.0,CU188,United Kingdom
+ORD00180,MUG-01,Stoneware mug,1,2026-07-22 19:49,12.0,CU188,United Kingdom
+R00180,MUG-01,Stoneware mug,-1,2026-07-24 19:49,12.0,CU188,United Kingdom
+ORD00180,INF-01,Steel infuser,2,2026-07-22 19:49,4.5,CU188,United Kingdom
+ORD00181,GFT-01,Tea gift box,1,2026-07-22 11:04,32.0,CU209,United Kingdom
+ORD00181,POT-01,Glass teapot 1L,3,2026-07-22 11:04,24.0,CU209,United Kingdom
+ORD00181,MUG-01,Stoneware mug,2,2026-07-22 11:04,12.0,CU209,United Kingdom
+ORD00182,MUG-02,Travel mug,1,2026-07-22 10:29,18.5,CU111,United Kingdom
+ORD00183,TEA-01,Earl Grey loose tea 100g,3,2026-07-22 19:31,6.5,CU169,United Kingdom
+ORD00183,CAD-01,Tin caddy,2,2026-07-22 19:31,9.0,CU169,United Kingdom
+ORD00183,INF-01,Steel infuser,1,2026-07-22 19:31,4.5,CU169,United Kingdom
+ORD00184,CAD-01,Tin caddy,3,2026-07-23 17:21,9.0,CU167,United Kingdom
+ORD00185,MUG-01,Stoneware mug,1,2026-07-23 16:11,12.0,CU111,United Kingdom
+ORD00186,GFT-01,Tea gift box,2,2026-07-23 12:54,32.0,CU228,United Kingdom
+ORD00186,MUG-01,Stoneware mug,1,2026-07-23 12:54,12.0,CU228,United Kingdom
+ORD00187,POT-01,Glass teapot 1L,3,2026-07-23 08:06,24.0,CU154,United Kingdom
+ORD00188,MUG-01,Stoneware mug,2,2026-07-23 19:53,12.0,CU202,United Kingdom
+ORD00188,TEA-02,Green sencha 100g,2,2026-07-23 19:53,7.2,CU202,United Kingdom
+ORD00189,TEA-01,Earl Grey loose tea 100g,3,2026-07-23 15:39,6.5,CU135,United Kingdom
+ORD00189,MUG-02,Travel mug,3,2026-07-23 15:39,18.5,CU135,United Kingdom
+ORD00190,POT-01,Glass teapot 1L,3,2026-07-23 14:25,24.0,CU203,United Kingdom
+ORD00190,TEA-02,Green sencha 100g,1,2026-07-23 14:25,7.2,CU203,United Kingdom
+ORD00190,TEA-01,Earl Grey loose tea 100g,2,2026-07-23 14:25,6.5,CU203,United Kingdom
+ORD00191,CAD-01,Tin caddy,3,2026-07-24 18:30,9.0,CU158,United Kingdom
+ORD00192,CAD-01,Tin caddy,3,2026-07-24 11:51,9.0,CU203,United Kingdom
+ORD00193,MUG-02,Travel mug,3,2026-07-24 19:54,18.5,CU147,Ireland
+ORD00193,CAD-01,Tin caddy,3,2026-07-24 19:54,9.0,CU147,Ireland
+ORD00193,GFT-01,Tea gift box,1,2026-07-24 19:54,32.0,CU147,Ireland
+ORD00194,TEA-02,Green sencha 100g,2,2026-07-24 17:12,7.2,CU201,Ireland
+ORD00195,GFT-01,Tea gift box,3,2026-07-24 14:44,32.0,CU126,United Kingdom
+ORD00195,MUG-02,Travel mug,3,2026-07-24 14:44,18.5,CU126,United Kingdom
+ORD00195,TEA-02,Green sencha 100g,1,2026-07-24 14:44,7.2,CU126,United Kingdom
+R00195,TEA-02,Green sencha 100g,-1,2026-07-26 14:44,7.2,CU126,United Kingdom
+ORD00196,TEA-01,Earl Grey loose tea 100g,1,2026-07-25 11:52,6.5,CU171,United Kingdom
+ORD00197,MUG-01,Stoneware mug,1,2026-07-25 08:47,12.0,CU136,Ireland
+ORD00197,POT-01,Glass teapot 1L,3,2026-07-25 08:47,24.0,CU136,Ireland
+ORD00198,INF-01,Steel infuser,2,2026-07-25 15:16,4.5,CU221,United Kingdom
+ORD00199,GFT-01,Tea gift box,3,2026-07-27 13:58,32.0,CU218,United Kingdom
+ORD00200,INF-01,Steel infuser,3,2026-07-27 12:34,4.5,CU182,United Kingdom
+ORD00200,MUG-01,Stoneware mug,3,2026-07-27 12:34,12.0,CU182,United Kingdom
+ORD00200,GFT-01,Tea gift box,1,2026-07-27 12:34,32.0,CU182,United Kingdom
+ORD00201,INF-01,Steel infuser,2,2026-07-27 11:05,4.5,CU190,United Kingdom
+ORD00201,MUG-01,Stoneware mug,2,2026-07-27 11:05,12.0,CU190,United Kingdom
+ORD00202,GFT-01,Tea gift box,2,2026-07-27 09:32,32.0,CU153,United Kingdom
+ORD00203,TEA-02,Green sencha 100g,2,2026-07-27 14:36,7.2,CU105,United Kingdom
+ORD00203,MUG-01,Stoneware mug,1,2026-07-27 14:36,12.0,CU105,United Kingdom
+ORD00204,POT-01,Glass teapot 1L,3,2026-07-27 17:34,24.0,CU204,United Kingdom
+ORD00205,CAD-01,Tin caddy,2,2026-07-27 16:39,9.0,CU161,United Kingdom
+ORD00206,INF-01,Steel infuser,1,2026-07-28 11:33,4.5,CU192,United Kingdom
+ORD00207,MUG-01,Stoneware mug,1,2026-07-28 11:31,12.0,CU200,United Kingdom
+ORD00207,MUG-02,Travel mug,3,2026-07-28 11:31,18.5,CU200,United Kingdom
+ORD00207,TEA-01,Earl Grey loose tea 100g,3,2026-07-28 11:31,6.5,CU200,United Kingdom
+ORD00208,INF-01,Steel infuser,1,2026-07-28 11:00,4.5,CU159,United Kingdom
+ORD00208,MUG-01,Stoneware mug,1,2026-07-28 11:00,12.0,CU159,United Kingdom
+ORD00208,CAD-01,Tin caddy,2,2026-07-28 11:00,9.0,CU159,United Kingdom
+ORD00209,TEA-01,Earl Grey loose tea 100g,3,2026-07-28 13:23,6.5,CU211,Ireland
+ORD00210,POT-01,Glass teapot 1L,1,2026-07-28 19:03,24.0,CU142,France
+ORD00211,CAD-01,Tin caddy,3,2026-07-28 15:47,9.0,CU105,United Kingdom
+ORD00211,INF-01,Steel infuser,3,2026-07-28 15:47,4.5,CU105,United Kingdom
+ORD00212,GFT-01,Tea gift box,2,2026-07-28 10:24,32.0,CU191,United Kingdom
+ORD00213,MUG-02,Travel mug,3,2026-07-28 11:40,18.5,CU140,United Kingdom
+ORD00213,POT-01,Glass teapot 1L,1,2026-07-28 11:40,24.0,CU140,United Kingdom
+ORD00214,MUG-01,Stoneware mug,1,2026-07-29 15:15,12.0,CU179,United Kingdom
+ORD00214,POT-01,Glass teapot 1L,3,2026-07-29 15:15,24.0,CU179,United Kingdom
+ORD00215,POT-01,Glass teapot 1L,2,2026-07-29 13:26,24.0,CU180,France
+ORD00215,INF-01,Steel infuser,2,2026-07-29 13:26,4.5,CU180,France
+ORD00215,MUG-02,Travel mug,3,2026-07-29 13:26,18.5,CU180,France
+ORD00216,MUG-01,Stoneware mug,1,2026-07-29 15:56,12.0,CU211,United Kingdom
+ORD00217,CAD-01,Tin caddy,3,2026-07-29 11:46,9.0,CU249,United Kingdom
+ORD00218,GFT-01,Tea gift box,3,2026-07-29 12:43,32.0,CU189,Ireland
+ORD00218,TEA-02,Green sencha 100g,3,2026-07-29 12:43,7.2,CU189,Ireland
+ORD00219,CAD-01,Tin caddy,1,2026-07-29 13:25,9.0,CU221,United Kingdom
+ORD00220,CAD-01,Tin caddy,2,2026-07-29 14:31,9.0,CU101,United Kingdom
+ORD00221,CAD-01,Tin caddy,1,2026-07-30 14:48,9.0,CU211,United Kingdom
+ORD00222,CAD-01,Tin caddy,1,2026-07-30 10:37,9.0,CU154,United Kingdom
+ORD00222,MUG-01,Stoneware mug,2,2026-07-30 10:37,12.0,CU154,United Kingdom
+R00222,MUG-01,Stoneware mug,-2,2026-08-01 10:37,12.0,CU154,United Kingdom
+ORD00223,TEA-01,Earl Grey loose tea 100g,3,2026-07-30 11:50,6.5,CU255,United Kingdom
+ORD00223,MUG-02,Travel mug,3,2026-07-30 11:50,18.5,CU255,United Kingdom
+ORD00223,CAD-01,Tin caddy,2,2026-07-30 11:50,9.0,CU255,United Kingdom
+ORD00224,TEA-02,Green sencha 100g,3,2026-07-30 11:40,7.2,CU156,United Kingdom
+ORD00225,POT-01,Glass teapot 1L,2,2026-07-30 15:07,24.0,CU146,Ireland
+ORD00225,MUG-01,Stoneware mug,1,2026-07-30 15:07,12.0,CU146,Ireland
+ORD00225,MUG-02,Travel mug,2,2026-07-30 15:07,18.5,CU146,Ireland
+ORD00226,MUG-01,Stoneware mug,1,2026-07-30 14:56,12.0,CU142,France
+ORD00226,TEA-02,Green sencha 100g,1,2026-07-30 14:56,7.2,CU142,France
+ORD00227,POT-01,Glass teapot 1L,2,2026-07-30 18:02,24.0,CU143,France
+ORD00227,TEA-01,Earl Grey loose tea 100g,1,2026-07-30 18:02,6.5,CU143,France
+ORD00228,INF-01,Steel infuser,3,2026-07-30 09:00,4.5,CU158,United Kingdom
+ORD00228,TEA-02,Green sencha 100g,1,2026-07-30 09:00,7.2,CU158,United Kingdom
+ORD00229,GFT-01,Tea gift box,3,2026-07-30 11:30,32.0,CU188,Ireland
+ORD00229,INF-01,Steel infuser,1,2026-07-30 11:30,4.5,CU188,Ireland
+ORD00230,TEA-02,Green sencha 100g,3,2026-07-30 12:17,7.2,CU215,Ireland
+ORD00230,INF-01,Steel infuser,3,2026-07-30 12:17,4.5,CU215,Ireland
+ORD00231,POT-01,Glass teapot 1L,1,2026-07-30 15:40,24.0,CU224,United Kingdom
+ORD00232,GFT-01,Tea gift box,3,2026-07-30 12:52,32.0,CU196,United Kingdom
+ORD00232,TEA-01,Earl Grey loose tea 100g,1,2026-07-30 12:52,6.5,CU196,United Kingdom
+ORD00232,TEA-02,Green sencha 100g,1,2026-07-30 12:52,7.2,CU196,United Kingdom
+ORD00233,MUG-01,Stoneware mug,3,2026-07-30 16:33,12.0,CU187,Ireland
+ORD00233,MUG-02,Travel mug,3,2026-07-30 16:33,18.5,CU187,Ireland
+ORD00234,MUG-01,Stoneware mug,1,2026-07-30 11:14,12.0,CU117,United Kingdom
+ORD00234,GFT-01,Tea gift box,2,2026-07-30 11:14,32.0,CU117,United Kingdom
+R00234,GFT-01,Tea gift box,-2,2026-08-01 11:14,32.0,CU117,United Kingdom
+ORD00235,TEA-01,Earl Grey loose tea 100g,2,2026-07-30 10:46,6.5,CU188,United Kingdom
+ORD00235,MUG-02,Travel mug,2,2026-07-30 10:46,18.5,CU188,United Kingdom
+ORD00236,MUG-02,Travel mug,3,2026-07-30 12:19,18.5,CU209,United Kingdom
+ORD00236,INF-01,Steel infuser,2,2026-07-30 12:19,4.5,CU209,United Kingdom
+ORD00237,GFT-01,Tea gift box,1,2026-07-31 14:19,32.0,CU233,United Kingdom
+ORD00237,INF-01,Steel infuser,2,2026-07-31 14:19,4.5,CU233,United Kingdom
+ORD00238,POT-01,Glass teapot 1L,3,2026-07-31 14:39,24.0,CU133,Ireland
+ORD00238,TEA-02,Green sencha 100g,1,2026-07-31 14:39,7.2,CU133,Ireland
+ORD00238,INF-01,Steel infuser,2,2026-07-31 14:39,4.5,CU133,Ireland
+ORD00239,TEA-01,Earl Grey loose tea 100g,2,2026-07-31 15:00,6.5,CU220,United Kingdom
+ORD00239,INF-01,Steel infuser,3,2026-07-31 15:00,4.5,CU220,United Kingdom
+ORD00239,TEA-02,Green sencha 100g,1,2026-07-31 15:00,7.2,CU220,United Kingdom
+ORD00240,INF-01,Steel infuser,2,2026-07-31 11:38,4.5,CU119,United Kingdom
+ORD00241,POT-01,Glass teapot 1L,3,2026-07-31 11:52,24.0,CU240,United Kingdom
+ORD00241,MUG-02,Travel mug,1,2026-07-31 11:52,18.5,CU240,United Kingdom
+ORD00241,GFT-01,Tea gift box,2,2026-07-31 11:52,32.0,CU240,United Kingdom
+ORD00242,POT-01,Glass teapot 1L,1,2026-07-31 09:59,24.0,CU209,United Kingdom
+ORD00242,TEA-02,Green sencha 100g,1,2026-07-31 09:59,7.2,CU209,United Kingdom
+ORD00242,INF-01,Steel infuser,3,2026-07-31 09:59,4.5,CU209,United Kingdom
+ORD00243,CAD-01,Tin caddy,2,2026-07-31 12:28,9.0,CU123,Ireland
+ORD00243,INF-01,Steel infuser,3,2026-07-31 12:28,4.5,CU123,Ireland
+ORD00243,GFT-01,Tea gift box,1,2026-07-31 12:28,32.0,CU123,Ireland
+ORD00244,TEA-01,Earl Grey loose tea 100g,3,2026-07-31 09:56,6.5,CU189,United Kingdom
+ORD00244,INF-01,Steel infuser,2,2026-07-31 09:56,4.5,CU189,United Kingdom
+ORD00244,MUG-02,Travel mug,2,2026-07-31 09:56,18.5,CU189,United Kingdom
+ORD00245,CAD-01,Tin caddy,3,2026-07-31 13:01,9.0,CU201,United Kingdom
+ORD00245,TEA-01,Earl Grey loose tea 100g,3,2026-07-31 13:01,6.5,CU201,United Kingdom
+ORD00245,TEA-02,Green sencha 100g,2,2026-07-31 13:01,7.2,CU201,United Kingdom
+ORD00246,GFT-01,Tea gift box,3,2026-07-31 17:58,32.0,CU122,United Kingdom
+R00246,GFT-01,Tea gift box,-3,2026-08-02 17:58,32.0,CU122,United Kingdom
+ORD00246,CAD-01,Tin caddy,3,2026-07-31 17:58,9.0,CU122,United Kingdom
+ORD00246,TEA-02,Green sencha 100g,3,2026-07-31 17:58,7.2,CU122,United Kingdom
+ORD00247,CAD-01,Tin caddy,3,2026-07-31 10:52,9.0,CU191,United Kingdom
+ORD00247,TEA-02,Green sencha 100g,3,2026-07-31 10:52,7.2,CU191,United Kingdom
+ORD00248,MUG-01,Stoneware mug,1,2026-08-01 12:17,12.0,CU110,United Kingdom
+ORD00248,POT-01,Glass teapot 1L,2,2026-08-01 12:17,24.0,CU110,United Kingdom
+ORD00248,TEA-02,Green sencha 100g,2,2026-08-01 12:17,7.2,CU110,United Kingdom
+ORD00249,INF-01,Steel infuser,1,2026-08-01 14:34,4.5,CU168,Ireland
+ORD00250,INF-01,Steel infuser,1,2026-08-01 17:45,4.5,CU207,United Kingdom
+ORD00250,TEA-01,Earl Grey loose tea 100g,2,2026-08-01 17:45,6.5,CU207,United Kingdom
+ORD00251,CAD-01,Tin caddy,3,2026-08-01 13:01,9.0,CU142,United Kingdom
+ORD00252,CAD-01,Tin caddy,2,2026-08-01 14:07,9.0,CU200,United Kingdom
+ORD00252,TEA-02,Green sencha 100g,3,2026-08-01 14:07,7.2,CU200,United Kingdom
+ORD00253,CAD-01,Tin caddy,1,2026-08-01 19:52,9.0,CU149,United Kingdom
+ORD00253,MUG-01,Stoneware mug,1,2026-08-01 19:52,12.0,CU149,United Kingdom
+ORD00254,INF-01,Steel infuser,2,2026-08-01 08:02,4.5,CU195,United Kingdom
+ORD00255,MUG-01,Stoneware mug,1,2026-08-01 09:32,12.0,CU103,United Kingdom
+ORD00255,TEA-01,Earl Grey loose tea 100g,2,2026-08-01 09:32,6.5,CU103,United Kingdom
+ORD00255,INF-01,Steel infuser,1,2026-08-01 09:32,4.5,CU103,United Kingdom
+ORD00256,TEA-01,Earl Grey loose tea 100g,3,2026-08-03 13:22,6.5,CU178,United Kingdom
+ORD00256,GFT-01,Tea gift box,3,2026-08-03 13:22,32.0,CU178,United Kingdom
+ORD00257,POT-01,Glass teapot 1L,1,2026-08-03 10:29,24.0,CU139,United Kingdom
+ORD00258,MUG-01,Stoneware mug,3,2026-08-03 10:32,12.0,CU249,Ireland
+ORD00258,GFT-01,Tea gift box,2,2026-08-03 10:32,32.0,CU249,Ireland
+ORD00258,TEA-01,Earl Grey loose tea 100g,1,2026-08-03 10:32,6.5,CU249,Ireland
+ORD00259,TEA-01,Earl Grey loose tea 100g,1,2026-08-03 09:17,6.5,CU237,United Kingdom
+ORD00260,GFT-01,Tea gift box,2,2026-08-03 12:53,32.0,CU235,United Kingdom
+ORD00260,TEA-02,Green sencha 100g,1,2026-08-03 12:53,7.2,CU235,United Kingdom
+ORD00260,POT-01,Glass teapot 1L,2,2026-08-03 12:53,24.0,CU235,United Kingdom
+ORD00261,TEA-01,Earl Grey loose tea 100g,2,2026-08-03 15:37,6.5,CU138,United Kingdom
+ORD00261,CAD-01,Tin caddy,3,2026-08-03 15:37,9.0,CU138,United Kingdom
+ORD00261,MUG-01,Stoneware mug,2,2026-08-03 15:37,12.0,CU138,United Kingdom
+ORD00262,TEA-01,Earl Grey loose tea 100g,2,2026-08-03 10:43,6.5,CU192,United Kingdom
+ORD00263,CAD-01,Tin caddy,1,2026-08-03 15:56,9.0,CU237,United Kingdom
+ORD00263,TEA-01,Earl Grey loose tea 100g,3,2026-08-03 15:56,6.5,CU237,United Kingdom
+ORD00263,TEA-02,Green sencha 100g,3,2026-08-03 15:56,7.2,CU237,United Kingdom
+ORD00264,POT-01,Glass teapot 1L,2,2026-08-03 09:52,24.0,CU171,United Kingdom
+ORD00264,MUG-01,Stoneware mug,3,2026-08-03 09:52,12.0,CU171,United Kingdom
+ORD00264,MUG-02,Travel mug,2,2026-08-03 09:52,18.5,CU171,United Kingdom
+ORD00265,POT-01,Glass teapot 1L,3,2026-08-04 19:51,24.0,CU186,Ireland
+ORD00265,CAD-01,Tin caddy,2,2026-08-04 19:51,9.0,CU186,Ireland
+ORD00266,TEA-02,Green sencha 100g,1,2026-08-04 19:51,7.2,CU108,Ireland
+ORD00267,POT-01,Glass teapot 1L,3,2026-08-04 19:12,24.0,CU138,United Kingdom
+ORD00268,MUG-02,Travel mug,1,2026-08-04 19:56,18.5,CU199,United Kingdom
+ORD00269,MUG-01,Stoneware mug,3,2026-08-04 10:23,12.0,CU158,United Kingdom
+ORD00269,GFT-01,Tea gift box,1,2026-08-04 10:23,32.0,CU158,United Kingdom
+ORD00270,GFT-01,Tea gift box,3,2026-08-04 14:10,32.0,CU250,France
+ORD00270,TEA-02,Green sencha 100g,3,2026-08-04 14:10,7.2,CU250,France
+ORD00270,POT-01,Glass teapot 1L,3,2026-08-04 14:10,24.0,CU250,France
+ORD00271,TEA-01,Earl Grey loose tea 100g,3,2026-08-04 12:24,6.5,CU248,Ireland
+ORD00271,GFT-01,Tea gift box,3,2026-08-04 12:24,32.0,CU248,Ireland
+ORD00272,INF-01,Steel infuser,1,2026-08-04 10:21,4.5,CU218,United Kingdom
+ORD00272,CAD-01,Tin caddy,1,2026-08-04 10:21,9.0,CU218,United Kingdom
+R00272,CAD-01,Tin caddy,-1,2026-08-06 10:21,9.0,CU218,United Kingdom
+ORD00272,TEA-02,Green sencha 100g,3,2026-08-04 10:21,7.2,CU218,United Kingdom
+ORD00273,POT-01,Glass teapot 1L,3,2026-08-04 12:17,24.0,CU177,United Kingdom
+ORD00274,GFT-01,Tea gift box,2,2026-08-04 18:12,32.0,CU175,United Kingdom
+ORD00275,INF-01,Steel infuser,1,2026-08-04 08:06,4.5,CU172,United Kingdom
+ORD00275,TEA-01,Earl Grey loose tea 100g,3,2026-08-04 08:06,6.5,CU172,United Kingdom
+ORD00275,GFT-01,Tea gift box,3,2026-08-04 08:06,32.0,CU172,United Kingdom
+ORD00276,CAD-01,Tin caddy,3,2026-08-04 14:31,9.0,CU244,United Kingdom
+ORD00276,MUG-02,Travel mug,1,2026-08-04 14:31,18.5,CU244,United Kingdom
+ORD00277,TEA-01,Earl Grey loose tea 100g,3,2026-08-04 11:03,6.5,CU190,France
+ORD00278,CAD-01,Tin caddy,1,2026-08-05 13:36,9.0,CU216,United Kingdom
+ORD00279,POT-01,Glass teapot 1L,2,2026-08-05 08:47,24.0,CU170,United Kingdom
+ORD00279,GFT-01,Tea gift box,2,2026-08-05 08:47,32.0,CU170,United Kingdom
+ORD00279,TEA-02,Green sencha 100g,3,2026-08-05 08:47,7.2,CU170,United Kingdom
+ORD00280,MUG-01,Stoneware mug,3,2026-08-05 08:03,12.0,CU212,United Kingdom
+ORD00280,INF-01,Steel infuser,3,2026-08-05 08:03,4.5,CU212,United Kingdom
+ORD00281,MUG-01,Stoneware mug,1,2026-08-05 17:56,12.0,CU111,United Kingdom
+ORD00281,GFT-01,Tea gift box,3,2026-08-05 17:56,32.0,CU111,United Kingdom
+ORD00282,CAD-01,Tin caddy,1,2026-08-05 15:38,9.0,CU114,United Kingdom
+ORD00282,POT-01,Glass teapot 1L,2,2026-08-05 15:38,24.0,CU114,United Kingdom
+ORD00282,TEA-01,Earl Grey loose tea 100g,2,2026-08-05 15:38,6.5,CU114,United Kingdom
+ORD00283,GFT-01,Tea gift box,2,2026-08-05 16:11,32.0,CU114,United Kingdom
+ORD00284,GFT-01,Tea gift box,1,2026-08-05 11:32,32.0,CU160,United Kingdom
+ORD00284,TEA-01,Earl Grey loose tea 100g,2,2026-08-05 11:32,6.5,CU160,United Kingdom
+ORD00284,CAD-01,Tin caddy,2,2026-08-05 11:32,9.0,CU160,United Kingdom
+ORD00285,TEA-01,Earl Grey loose tea 100g,3,2026-08-05 09:14,6.5,CU254,United Kingdom
+ORD00285,TEA-02,Green sencha 100g,1,2026-08-05 09:14,7.2,CU254,United Kingdom
+ORD00286,POT-01,Glass teapot 1L,1,2026-08-05 14:05,24.0,CU193,United Kingdom
+ORD00286,TEA-02,Green sencha 100g,1,2026-08-05 14:05,7.2,CU193,United Kingdom
+ORD00287,GFT-01,Tea gift box,3,2026-08-05 10:02,32.0,CU215,United Kingdom
+ORD00287,CAD-01,Tin caddy,2,2026-08-05 10:02,9.0,CU215,United Kingdom
+ORD00288,GFT-01,Tea gift box,2,2026-08-05 14:23,32.0,CU109,United Kingdom
+ORD00288,CAD-01,Tin caddy,3,2026-08-05 14:23,9.0,CU109,United Kingdom
+ORD00289,POT-01,Glass teapot 1L,3,2026-08-05 11:36,24.0,CU174,United Kingdom
+ORD00289,TEA-01,Earl Grey loose tea 100g,1,2026-08-05 11:36,6.5,CU174,United Kingdom
+ORD00289,MUG-02,Travel mug,1,2026-08-05 11:36,18.5,CU174,United Kingdom
+ORD00290,TEA-01,Earl Grey loose tea 100g,2,2026-08-05 19:33,6.5,CU211,Ireland
+ORD00290,GFT-01,Tea gift box,2,2026-08-05 19:33,32.0,CU211,Ireland
+ORD00291,INF-01,Steel infuser,1,2026-08-05 16:49,4.5,CU243,United Kingdom
+ORD00291,MUG-01,Stoneware mug,3,2026-08-05 16:49,12.0,CU243,United Kingdom
+ORD00292,INF-01,Steel infuser,1,2026-08-05 17:13,4.5,CU104,United Kingdom
+ORD00293,INF-01,Steel infuser,3,2026-08-05 17:09,4.5,CU227,United Kingdom
+ORD00293,TEA-01,Earl Grey loose tea 100g,3,2026-08-05 17:09,6.5,CU227,United Kingdom
+ORD00294,MUG-01,Stoneware mug,3,2026-08-05 16:28,12.0,CU131,United Kingdom
+ORD00294,POT-01,Glass teapot 1L,1,2026-08-05 16:28,24.0,CU131,United Kingdom
+ORD00294,MUG-02,Travel mug,3,2026-08-05 16:28,18.5,CU131,United Kingdom
+ORD00295,POT-01,Glass teapot 1L,1,2026-08-06 18:39,24.0,CU242,United Kingdom
+ORD00295,INF-01,Steel infuser,3,2026-08-06 18:39,4.5,CU242,United Kingdom
+ORD00295,CAD-01,Tin caddy,2,2026-08-06 18:39,9.0,CU242,United Kingdom
+ORD00296,GFT-01,Tea gift box,3,2026-08-06 10:24,32.0,CU210,United Kingdom
+ORD00296,MUG-02,Travel mug,3,2026-08-06 10:24,18.5,CU210,United Kingdom
+ORD00297,GFT-01,Tea gift box,1,2026-08-06 18:26,32.0,CU158,United Kingdom
+ORD00298,TEA-02,Green sencha 100g,3,2026-08-06 13:51,7.2,CU162,United Kingdom
+ORD00298,POT-01,Glass teapot 1L,1,2026-08-06 13:51,24.0,CU162,United Kingdom
+ORD00298,GFT-01,Tea gift box,2,2026-08-06 13:51,32.0,CU162,United Kingdom
+ORD00299,MUG-01,Stoneware mug,1,2026-08-06 11:12,12.0,CU154,United Kingdom
+ORD00299,POT-01,Glass teapot 1L,3,2026-08-06 11:12,24.0,CU154,United Kingdom
+ORD00299,TEA-02,Green sencha 100g,1,2026-08-06 11:12,7.2,CU154,United Kingdom
+ORD00300,POT-01,Glass teapot 1L,3,2026-08-06 18:01,24.0,CU202,United Kingdom
+ORD00300,GFT-01,Tea gift box,3,2026-08-06 18:01,32.0,CU202,United Kingdom
+ORD00301,MUG-01,Stoneware mug,3,2026-08-06 15:55,12.0,CU119,United Kingdom
+ORD00301,TEA-01,Earl Grey loose tea 100g,1,2026-08-06 15:55,6.5,CU119,United Kingdom
+ORD00301,TEA-02,Green sencha 100g,3,2026-08-06 15:55,7.2,CU119,United Kingdom
+ORD00302,POT-01,Glass teapot 1L,3,2026-08-06 14:49,24.0,CU116,United Kingdom
+ORD00302,INF-01,Steel infuser,3,2026-08-06 14:49,4.5,CU116,United Kingdom
+ORD00303,TEA-02,Green sencha 100g,3,2026-08-06 12:33,7.2,CU151,United Kingdom
+ORD00303,GFT-01,Tea gift box,1,2026-08-06 12:33,32.0,CU151,United Kingdom
+ORD00303,POT-01,Glass teapot 1L,3,2026-08-06 12:33,24.0,CU151,United Kingdom
+ORD00304,MUG-02,Travel mug,1,2026-08-06 13:42,18.5,CU105,United Kingdom
+ORD00305,TEA-02,Green sencha 100g,2,2026-08-06 12:03,7.2,CU149,United Kingdom
+ORD00305,MUG-01,Stoneware mug,2,2026-08-06 12:03,12.0,CU149,United Kingdom
+ORD00306,TEA-01,Earl Grey loose tea 100g,3,2026-08-06 16:39,6.5,CU214,United Kingdom
+ORD00306,MUG-01,Stoneware mug,3,2026-08-06 16:39,12.0,CU214,United Kingdom
+ORD00307,INF-01,Steel infuser,3,2026-08-06 16:28,4.5,CU182,United Kingdom
+ORD00307,CAD-01,Tin caddy,1,2026-08-06 16:28,9.0,CU182,United Kingdom
+ORD00307,MUG-01,Stoneware mug,1,2026-08-06 16:28,12.0,CU182,United Kingdom
+ORD00308,TEA-02,Green sencha 100g,2,2026-08-06 12:07,7.2,CU104,United Kingdom
+ORD00308,GFT-01,Tea gift box,1,2026-08-06 12:07,32.0,CU104,United Kingdom
+ORD00309,TEA-02,Green sencha 100g,1,2026-08-07 15:27,7.2,CU198,United Kingdom
+ORD00309,INF-01,Steel infuser,1,2026-08-07 15:27,4.5,CU198,United Kingdom
+ORD00309,MUG-02,Travel mug,3,2026-08-07 15:27,18.5,CU198,United Kingdom
+ORD00310,CAD-01,Tin caddy,3,2026-08-07 15:34,9.0,CU142,United Kingdom
+ORD00310,TEA-01,Earl Grey loose tea 100g,3,2026-08-07 15:34,6.5,CU142,United Kingdom
+ORD00311,GFT-01,Tea gift box,1,2026-08-07 18:57,32.0,CU177,United Kingdom
+ORD00311,MUG-02,Travel mug,2,2026-08-07 18:57,18.5,CU177,United Kingdom
+ORD00312,INF-01,Steel infuser,3,2026-08-07 10:55,4.5,CU216,United Kingdom
+ORD00313,TEA-02,Green sencha 100g,3,2026-08-07 10:01,7.2,CU186,United Kingdom
+ORD00314,MUG-02,Travel mug,3,2026-08-07 08:53,18.5,CU241,United Kingdom
+ORD00314,TEA-02,Green sencha 100g,3,2026-08-07 08:53,7.2,CU241,United Kingdom
+ORD00314,POT-01,Glass teapot 1L,1,2026-08-07 08:53,24.0,CU241,United Kingdom
+ORD00315,MUG-01,Stoneware mug,2,2026-08-07 16:08,12.0,CU172,France
+ORD00316,MUG-02,Travel mug,3,2026-08-07 17:48,18.5,CU114,United Kingdom
+ORD00317,TEA-02,Green sencha 100g,1,2026-08-07 08:11,7.2,CU135,United Kingdom
+ORD00317,MUG-01,Stoneware mug,2,2026-08-07 08:11,12.0,CU135,United Kingdom
+ORD00318,TEA-02,Green sencha 100g,2,2026-08-07 10:47,7.2,CU222,France
+ORD00318,GFT-01,Tea gift box,1,2026-08-07 10:47,32.0,CU222,France
+ORD00319,CAD-01,Tin caddy,3,2026-08-07 16:55,9.0,CU182,United Kingdom
+ORD00319,MUG-02,Travel mug,1,2026-08-07 16:55,18.5,CU182,United Kingdom
+ORD00319,INF-01,Steel infuser,3,2026-08-07 16:55,4.5,CU182,United Kingdom
+ORD00320,TEA-01,Earl Grey loose tea 100g,3,2026-08-08 13:04,6.5,CU101,United Kingdom
+ORD00320,TEA-02,Green sencha 100g,1,2026-08-08 13:04,7.2,CU101,United Kingdom
+ORD00321,MUG-02,Travel mug,3,2026-08-08 13:28,18.5,CU178,France
+ORD00321,INF-01,Steel infuser,3,2026-08-08 13:28,4.5,CU178,France
+ORD00321,GFT-01,Tea gift box,1,2026-08-08 13:28,32.0,CU178,France
+ORD00322,TEA-01,Earl Grey loose tea 100g,1,2026-08-08 13:42,6.5,CU251,France
+ORD00323,INF-01,Steel infuser,3,2026-08-08 12:56,4.5,CU212,United Kingdom
+ORD00323,GFT-01,Tea gift box,3,2026-08-08 12:56,32.0,CU212,United Kingdom
+ORD00324,TEA-02,Green sencha 100g,1,2026-08-10 09:50,7.2,CU189,United Kingdom
+ORD00324,INF-01,Steel infuser,2,2026-08-10 09:50,4.5,CU189,United Kingdom
+R00324,INF-01,Steel infuser,-2,2026-08-12 09:50,4.5,CU189,United Kingdom
+ORD00325,MUG-01,Stoneware mug,1,2026-08-10 10:57,12.0,CU132,France
+ORD00325,GFT-01,Tea gift box,2,2026-08-10 10:57,32.0,CU132,France
+R00325,GFT-01,Tea gift box,-2,2026-08-12 10:57,32.0,CU132,France
+ORD00326,MUG-02,Travel mug,3,2026-08-10 10:36,18.5,CU215,United Kingdom
+ORD00327,TEA-02,Green sencha 100g,1,2026-08-10 15:11,7.2,CU171,United Kingdom
+ORD00328,INF-01,Steel infuser,3,2026-08-10 08:19,4.5,CU120,United Kingdom
+ORD00328,CAD-01,Tin caddy,2,2026-08-10 08:19,9.0,CU120,United Kingdom
+ORD00328,MUG-01,Stoneware mug,3,2026-08-10 08:19,12.0,CU120,United Kingdom
+ORD00329,MUG-02,Travel mug,1,2026-08-11 12:23,18.5,CU152,United Kingdom
+ORD00330,GFT-01,Tea gift box,1,2026-08-11 13:30,32.0,CU176,United Kingdom
+ORD00330,CAD-01,Tin caddy,3,2026-08-11 13:30,9.0,CU176,United Kingdom
+ORD00331,CAD-01,Tin caddy,1,2026-08-11 14:18,9.0,CU173,United Kingdom
+ORD00332,GFT-01,Tea gift box,2,2026-08-11 17:20,32.0,CU254,United Kingdom
+ORD00332,TEA-01,Earl Grey loose tea 100g,2,2026-08-11 17:20,6.5,CU254,United Kingdom
+ORD00333,MUG-01,Stoneware mug,3,2026-08-11 13:15,12.0,CU117,United Kingdom
+ORD00334,POT-01,Glass teapot 1L,2,2026-08-11 09:20,24.0,CU124,United Kingdom
+ORD00334,GFT-01,Tea gift box,2,2026-08-11 09:20,32.0,CU124,United Kingdom
+ORD00334,INF-01,Steel infuser,1,2026-08-11 09:20,4.5,CU124,United Kingdom
+ORD00335,MUG-01,Stoneware mug,2,2026-08-11 10:46,12.0,CU113,United Kingdom
+ORD00336,GFT-01,Tea gift box,3,2026-08-12 13:41,32.0,CU220,United Kingdom
+ORD00336,POT-01,Glass teapot 1L,3,2026-08-12 13:41,24.0,CU220,United Kingdom
+ORD00336,TEA-01,Earl Grey loose tea 100g,1,2026-08-12 13:41,6.5,CU220,United Kingdom
+ORD00337,TEA-01,Earl Grey loose tea 100g,1,2026-08-12 10:39,6.5,CU245,Ireland
+ORD00337,MUG-01,Stoneware mug,1,2026-08-12 10:39,12.0,CU245,Ireland
+ORD00338,TEA-01,Earl Grey loose tea 100g,1,2026-08-12 11:21,6.5,CU169,Ireland
+ORD00338,MUG-02,Travel mug,3,2026-08-12 11:21,18.5,CU169,Ireland
+ORD00338,POT-01,Glass teapot 1L,1,2026-08-12 11:21,24.0,CU169,Ireland
+ORD00339,INF-01,Steel infuser,1,2026-08-12 10:22,4.5,CU178,United Kingdom
+ORD00340,TEA-02,Green sencha 100g,1,2026-08-12 10:15,7.2,CU102,United Kingdom
+ORD00341,MUG-01,Stoneware mug,1,2026-08-12 15:33,12.0,CU151,United Kingdom
+ORD00342,MUG-01,Stoneware mug,2,2026-08-12 09:26,12.0,CU174,United Kingdom
+ORD00342,CAD-01,Tin caddy,2,2026-08-12 09:26,9.0,CU174,United Kingdom
+ORD00342,POT-01,Glass teapot 1L,2,2026-08-12 09:26,24.0,CU174,United Kingdom
+ORD00343,GFT-01,Tea gift box,1,2026-08-12 11:52,32.0,CU233,Ireland
+ORD00343,MUG-02,Travel mug,2,2026-08-12 11:52,18.5,CU233,Ireland
+ORD00343,MUG-01,Stoneware mug,2,2026-08-12 11:52,12.0,CU233,Ireland
+ORD00344,GFT-01,Tea gift box,1,2026-08-12 09:27,32.0,CU206,Ireland
+ORD00344,TEA-01,Earl Grey loose tea 100g,2,2026-08-12 09:27,6.5,CU206,Ireland
+ORD00345,MUG-01,Stoneware mug,2,2026-08-12 10:49,12.0,CU197,United Kingdom
+ORD00346,CAD-01,Tin caddy,2,2026-08-12 13:17,9.0,CU150,Ireland
+ORD00347,POT-01,Glass teapot 1L,2,2026-08-12 08:25,24.0,CU254,United Kingdom
+ORD00348,MUG-02,Travel mug,2,2026-08-12 08:58,18.5,CU152,United Kingdom
+ORD00349,TEA-01,Earl Grey loose tea 100g,1,2026-08-12 10:18,6.5,CU165,United Kingdom
+ORD00350,POT-01,Glass teapot 1L,3,2026-08-12 13:21,24.0,CU112,United Kingdom
+ORD00350,CAD-01,Tin caddy,2,2026-08-12 13:21,9.0,CU112,United Kingdom
+ORD00351,TEA-01,Earl Grey loose tea 100g,2,2026-08-12 15:55,6.5,CU138,Ireland
+ORD00351,MUG-01,Stoneware mug,2,2026-08-12 15:55,12.0,CU138,Ireland
+ORD00352,INF-01,Steel infuser,2,2026-08-13 12:33,4.5,CU137,United Kingdom
+ORD00353,GFT-01,Tea gift box,3,2026-08-13 14:25,32.0,CU189,United Kingdom
+ORD00353,MUG-01,Stoneware mug,1,2026-08-13 14:25,12.0,CU189,United Kingdom
+ORD00353,TEA-01,Earl Grey loose tea 100g,1,2026-08-13 14:25,6.5,CU189,United Kingdom
+ORD00354,TEA-02,Green sencha 100g,2,2026-08-13 11:31,7.2,CU242,United Kingdom
+ORD00354,TEA-01,Earl Grey loose tea 100g,1,2026-08-13 11:31,6.5,CU242,United Kingdom
+ORD00354,MUG-02,Travel mug,3,2026-08-13 11:31,18.5,CU242,United Kingdom
+ORD00355,MUG-02,Travel mug,1,2026-08-13 19:37,18.5,CU237,United Kingdom
+ORD00355,CAD-01,Tin caddy,3,2026-08-13 19:37,9.0,CU237,United Kingdom
+ORD00355,MUG-01,Stoneware mug,1,2026-08-13 19:37,12.0,CU237,United Kingdom
+ORD00356,POT-01,Glass teapot 1L,2,2026-08-13 13:56,24.0,CU175,United Kingdom
+ORD00357,GFT-01,Tea gift box,3,2026-08-13 09:22,32.0,CU201,United Kingdom
+ORD00358,INF-01,Steel infuser,2,2026-08-13 12:09,4.5,CU116,United Kingdom
+ORD00359,INF-01,Steel infuser,1,2026-08-13 15:41,4.5,CU229,Ireland
+ORD00359,TEA-02,Green sencha 100g,1,2026-08-13 15:41,7.2,CU229,Ireland
+ORD00359,CAD-01,Tin caddy,1,2026-08-13 15:41,9.0,CU229,Ireland
+ORD00360,MUG-02,Travel mug,1,2026-08-14 17:48,18.5,CU121,United Kingdom
+ORD00361,MUG-01,Stoneware mug,1,2026-08-14 15:37,12.0,CU213,United Kingdom
+ORD00361,TEA-01,Earl Grey loose tea 100g,3,2026-08-14 15:37,6.5,CU213,United Kingdom
+ORD00362,TEA-02,Green sencha 100g,3,2026-08-14 09:34,7.2,CU232,United Kingdom
+ORD00362,INF-01,Steel infuser,1,2026-08-14 09:34,4.5,CU232,United Kingdom
+ORD00362,GFT-01,Tea gift box,2,2026-08-14 09:34,32.0,CU232,United Kingdom
+ORD00363,CAD-01,Tin caddy,3,2026-08-14 12:19,9.0,CU224,United Kingdom
+ORD00363,TEA-01,Earl Grey loose tea 100g,3,2026-08-14 12:19,6.5,CU224,United Kingdom
+ORD00364,GFT-01,Tea gift box,2,2026-08-14 17:46,32.0,CU114,United Kingdom
+ORD00364,MUG-02,Travel mug,2,2026-08-14 17:46,18.5,CU114,United Kingdom
+ORD00365,INF-01,Steel infuser,1,2026-08-14 08:04,4.5,CU134,United Kingdom
+ORD00365,MUG-02,Travel mug,2,2026-08-14 08:04,18.5,CU134,United Kingdom
+ORD00366,TEA-01,Earl Grey loose tea 100g,1,2026-08-14 19:47,6.5,CU248,United Kingdom
+ORD00366,MUG-01,Stoneware mug,3,2026-08-14 19:47,12.0,CU248,United Kingdom
+ORD00366,INF-01,Steel infuser,1,2026-08-14 19:47,4.5,CU248,United Kingdom
+ORD00367,CAD-01,Tin caddy,2,2026-08-14 17:11,9.0,CU118,United Kingdom
+ORD00368,INF-01,Steel infuser,1,2026-08-14 18:44,4.5,CU116,United Kingdom
+ORD00368,TEA-01,Earl Grey loose tea 100g,3,2026-08-14 18:44,6.5,CU116,United Kingdom
+ORD00368,MUG-02,Travel mug,2,2026-08-14 18:44,18.5,CU116,United Kingdom
+R00368,MUG-02,Travel mug,-2,2026-08-16 18:44,18.5,CU116,United Kingdom
+ORD00369,TEA-01,Earl Grey loose tea 100g,2,2026-08-14 09:20,6.5,CU242,United Kingdom
+ORD00370,INF-01,Steel infuser,3,2026-08-14 18:38,4.5,CU192,United Kingdom
+ORD00371,MUG-01,Stoneware mug,1,2026-08-15 10:46,12.0,CU204,United Kingdom
+ORD00371,MUG-02,Travel mug,1,2026-08-15 10:46,18.5,CU204,United Kingdom
+ORD00372,TEA-02,Green sencha 100g,1,2026-08-15 15:37,7.2,CU215,United Kingdom
+ORD00373,POT-01,Glass teapot 1L,1,2026-08-15 15:32,24.0,CU118,United Kingdom
+ORD00373,GFT-01,Tea gift box,3,2026-08-15 15:32,32.0,CU118,United Kingdom
+ORD00374,POT-01,Glass teapot 1L,3,2026-08-17 12:32,24.0,CU221,France
+ORD00374,MUG-02,Travel mug,1,2026-08-17 12:32,18.5,CU221,France
+ORD00375,TEA-02,Green sencha 100g,2,2026-08-17 09:26,7.2,CU252,France
+ORD00375,MUG-01,Stoneware mug,2,2026-08-17 09:26,12.0,CU252,France
+ORD00376,MUG-02,Travel mug,3,2026-08-17 13:05,18.5,CU195,United Kingdom
+ORD00376,TEA-02,Green sencha 100g,1,2026-08-17 13:05,7.2,CU195,United Kingdom
+ORD00376,CAD-01,Tin caddy,1,2026-08-17 13:05,9.0,CU195,United Kingdom
+ORD00377,MUG-01,Stoneware mug,3,2026-08-17 16:27,12.0,CU225,United Kingdom
+ORD00377,TEA-01,Earl Grey loose tea 100g,2,2026-08-17 16:27,6.5,CU225,United Kingdom
+ORD00377,CAD-01,Tin caddy,2,2026-08-17 16:27,9.0,CU225,United Kingdom
+ORD00378,INF-01,Steel infuser,2,2026-08-17 16:04,4.5,CU119,France
+ORD00379,MUG-01,Stoneware mug,1,2026-08-17 12:08,12.0,CU187,United Kingdom
+ORD00380,MUG-01,Stoneware mug,2,2026-08-17 19:22,12.0,CU257,United Kingdom
+ORD00381,MUG-01,Stoneware mug,1,2026-08-17 09:07,12.0,CU258,United Kingdom
+ORD00381,CAD-01,Tin caddy,2,2026-08-17 09:07,9.0,CU258,United Kingdom
+ORD00382,MUG-02,Travel mug,2,2026-08-17 14:59,18.5,CU210,United Kingdom
+ORD00382,INF-01,Steel infuser,2,2026-08-17 14:59,4.5,CU210,United Kingdom
+ORD00382,TEA-01,Earl Grey loose tea 100g,1,2026-08-17 14:59,6.5,CU210,United Kingdom
+ORD00383,MUG-02,Travel mug,1,2026-08-17 09:58,18.5,CU221,United Kingdom
+ORD00384,MUG-01,Stoneware mug,1,2026-08-17 09:31,12.0,CU244,United Kingdom
+ORD00384,TEA-02,Green sencha 100g,2,2026-08-17 09:31,7.2,CU244,United Kingdom
+ORD00384,CAD-01,Tin caddy,3,2026-08-17 09:31,9.0,CU244,United Kingdom
+ORD00385,CAD-01,Tin caddy,3,2026-08-18 08:38,9.0,CU136,United Kingdom
+ORD00386,TEA-01,Earl Grey loose tea 100g,2,2026-08-18 17:52,6.5,CU161,United Kingdom
+ORD00386,INF-01,Steel infuser,3,2026-08-18 17:52,4.5,CU161,United Kingdom
+R00386,INF-01,Steel infuser,-3,2026-08-20 17:52,4.5,CU161,United Kingdom
+ORD00387,MUG-01,Stoneware mug,1,2026-08-18 19:35,12.0,CU149,United Kingdom
+ORD00388,INF-01,Steel infuser,1,2026-08-18 12:20,4.5,CU248,United Kingdom
+ORD00389,GFT-01,Tea gift box,3,2026-08-18 09:34,32.0,CU186,United Kingdom
+ORD00389,MUG-01,Stoneware mug,2,2026-08-18 09:34,12.0,CU186,United Kingdom
+ORD00390,CAD-01,Tin caddy,3,2026-08-18 08:31,9.0,CU180,United Kingdom
+ORD00391,INF-01,Steel infuser,3,2026-08-18 10:02,4.5,CU153,United Kingdom
+ORD00391,MUG-01,Stoneware mug,1,2026-08-18 10:02,12.0,CU153,United Kingdom
+ORD00392,GFT-01,Tea gift box,3,2026-08-19 18:31,32.0,CU140,United Kingdom
+ORD00392,CAD-01,Tin caddy,2,2026-08-19 18:31,9.0,CU140,United Kingdom
+ORD00393,TEA-02,Green sencha 100g,3,2026-08-19 10:55,7.2,CU137,United Kingdom
+ORD00393,GFT-01,Tea gift box,2,2026-08-19 10:55,32.0,CU137,United Kingdom
+ORD00394,TEA-02,Green sencha 100g,2,2026-08-19 12:23,7.2,CU179,Ireland
+ORD00395,TEA-02,Green sencha 100g,3,2026-08-19 15:23,7.2,CU138,United Kingdom
+ORD00396,CAD-01,Tin caddy,1,2026-08-20 13:03,9.0,CU163,United Kingdom
+ORD00396,MUG-02,Travel mug,1,2026-08-20 13:03,18.5,CU163,United Kingdom
+ORD00396,TEA-01,Earl Grey loose tea 100g,1,2026-08-20 13:03,6.5,CU163,United Kingdom
+ORD00397,CAD-01,Tin caddy,3,2026-08-20 08:39,9.0,CU249,United Kingdom
+ORD00397,TEA-01,Earl Grey loose tea 100g,2,2026-08-20 08:39,6.5,CU249,United Kingdom
+ORD00398,MUG-01,Stoneware mug,3,2026-08-20 10:45,12.0,CU160,United Kingdom
+ORD00398,CAD-01,Tin caddy,1,2026-08-20 10:45,9.0,CU160,United Kingdom
+ORD00398,INF-01,Steel infuser,3,2026-08-20 10:45,4.5,CU160,United Kingdom
+ORD00399,GFT-01,Tea gift box,2,2026-08-20 10:43,32.0,CU209,Ireland
+ORD00400,GFT-01,Tea gift box,1,2026-08-20 12:49,32.0,CU243,Ireland
+ORD00400,MUG-01,Stoneware mug,2,2026-08-20 12:49,12.0,CU243,Ireland
+ORD00401,TEA-01,Earl Grey loose tea 100g,3,2026-08-20 12:21,6.5,CU106,Ireland
+ORD00402,MUG-02,Travel mug,2,2026-08-20 08:30,18.5,CU206,United Kingdom
+ORD00403,MUG-01,Stoneware mug,2,2026-08-20 10:46,12.0,CU198,United Kingdom
+ORD00404,TEA-02,Green sencha 100g,1,2026-08-20 08:08,7.2,CU231,United Kingdom
+ORD00404,MUG-01,Stoneware mug,3,2026-08-20 08:08,12.0,CU231,United Kingdom
+ORD00404,GFT-01,Tea gift box,3,2026-08-20 08:08,32.0,CU231,United Kingdom
+ORD00405,TEA-01,Earl Grey loose tea 100g,3,2026-08-20 19:08,6.5,CU203,United Kingdom
+ORD00405,MUG-02,Travel mug,1,2026-08-20 19:08,18.5,CU203,United Kingdom
+ORD00406,POT-01,Glass teapot 1L,1,2026-08-21 14:30,24.0,CU128,United Kingdom
+ORD00406,MUG-02,Travel mug,3,2026-08-21 14:30,18.5,CU128,United Kingdom
+ORD00407,POT-01,Glass teapot 1L,3,2026-08-21 10:28,24.0,CU175,Ireland
+ORD00408,TEA-01,Earl Grey loose tea 100g,3,2026-08-21 12:36,6.5,CU222,United Kingdom
+ORD00408,POT-01,Glass teapot 1L,3,2026-08-21 12:36,24.0,CU222,United Kingdom
+ORD00409,GFT-01,Tea gift box,3,2026-08-21 18:52,32.0,CU214,United Kingdom
+ORD00409,MUG-02,Travel mug,2,2026-08-21 18:52,18.5,CU214,United Kingdom
+ORD00409,TEA-01,Earl Grey loose tea 100g,3,2026-08-21 18:52,6.5,CU214,United Kingdom
+ORD00410,POT-01,Glass teapot 1L,2,2026-08-21 17:29,24.0,CU245,United Kingdom
+ORD00411,TEA-01,Earl Grey loose tea 100g,1,2026-08-21 12:48,6.5,CU100,United Kingdom
+ORD00411,MUG-02,Travel mug,2,2026-08-21 12:48,18.5,CU100,United Kingdom
+ORD00411,GFT-01,Tea gift box,1,2026-08-21 12:48,32.0,CU100,United Kingdom
+ORD00412,MUG-02,Travel mug,3,2026-08-21 16:45,18.5,CU147,United Kingdom
+ORD00413,MUG-02,Travel mug,1,2026-08-21 09:35,18.5,CU132,United Kingdom
+ORD00414,MUG-02,Travel mug,1,2026-08-22 12:45,18.5,CU251,United Kingdom
+ORD00414,CAD-01,Tin caddy,2,2026-08-22 12:45,9.0,CU251,United Kingdom
+ORD00414,MUG-01,Stoneware mug,1,2026-08-22 12:45,12.0,CU251,United Kingdom
+ORD00415,MUG-02,Travel mug,3,2026-08-22 11:43,18.5,CU166,United Kingdom
+ORD00415,MUG-01,Stoneware mug,3,2026-08-22 11:43,12.0,CU166,United Kingdom
+ORD00416,MUG-01,Stoneware mug,2,2026-08-22 12:00,12.0,CU149,United Kingdom
+ORD00416,INF-01,Steel infuser,3,2026-08-22 12:00,4.5,CU149,United Kingdom
+ORD00417,TEA-02,Green sencha 100g,1,2026-08-22 15:44,7.2,CU129,United Kingdom
+ORD00418,TEA-01,Earl Grey loose tea 100g,2,2026-08-22 10:22,6.5,CU219,United Kingdom
+ORD00419,POT-01,Glass teapot 1L,2,2026-08-24 16:53,24.0,CU139,United Kingdom
+ORD00419,TEA-01,Earl Grey loose tea 100g,3,2026-08-24 16:53,6.5,CU139,United Kingdom
+ORD00420,TEA-01,Earl Grey loose tea 100g,1,2026-08-24 16:16,6.5,CU102,United Kingdom
+ORD00421,TEA-02,Green sencha 100g,3,2026-08-24 08:11,7.2,CU214,United Kingdom
+ORD00421,INF-01,Steel infuser,3,2026-08-24 08:11,4.5,CU214,United Kingdom
+ORD00422,GFT-01,Tea gift box,3,2026-08-24 15:10,32.0,CU158,United Kingdom
+ORD00422,INF-01,Steel infuser,3,2026-08-24 15:10,4.5,CU158,United Kingdom
+ORD00422,TEA-01,Earl Grey loose tea 100g,3,2026-08-24 15:10,6.5,CU158,United Kingdom
+ORD00423,TEA-01,Earl Grey loose tea 100g,1,2026-08-24 16:47,6.5,CU106,France
+ORD00423,MUG-02,Travel mug,2,2026-08-24 16:47,18.5,CU106,France
+ORD00423,GFT-01,Tea gift box,3,2026-08-24 16:47,32.0,CU106,France
+ORD00424,MUG-02,Travel mug,1,2026-08-24 19:40,18.5,CU160,United Kingdom
+ORD00425,GFT-01,Tea gift box,2,2026-08-24 14:03,32.0,CU141,Ireland
+ORD00425,TEA-02,Green sencha 100g,2,2026-08-24 14:03,7.2,CU141,Ireland
+ORD00425,TEA-01,Earl Grey loose tea 100g,3,2026-08-24 14:03,6.5,CU141,Ireland
+ORD00426,TEA-02,Green sencha 100g,2,2026-08-24 14:25,7.2,CU251,France
+ORD00427,MUG-01,Stoneware mug,3,2026-08-24 18:33,12.0,CU208,United Kingdom
+ORD00427,GFT-01,Tea gift box,1,2026-08-24 18:33,32.0,CU208,United Kingdom
+ORD00427,TEA-01,Earl Grey loose tea 100g,2,2026-08-24 18:33,6.5,CU208,United Kingdom
+ORD00428,MUG-02,Travel mug,3,2026-08-24 14:46,18.5,CU185,Ireland
+ORD00429,MUG-02,Travel mug,3,2026-08-24 19:11,18.5,CU105,United Kingdom
+ORD00430,POT-01,Glass teapot 1L,1,2026-08-25 17:01,24.0,CU139,France
+ORD00430,GFT-01,Tea gift box,1,2026-08-25 17:01,32.0,CU139,France
+ORD00430,TEA-02,Green sencha 100g,3,2026-08-25 17:01,7.2,CU139,France
+ORD00431,TEA-01,Earl Grey loose tea 100g,1,2026-08-25 18:57,6.5,CU160,United Kingdom
+ORD00431,POT-01,Glass teapot 1L,1,2026-08-25 18:57,24.0,CU160,United Kingdom
+ORD00432,TEA-01,Earl Grey loose tea 100g,3,2026-08-25 18:45,6.5,CU238,United Kingdom
+ORD00433,MUG-01,Stoneware mug,3,2026-08-25 08:27,12.0,CU109,United Kingdom
+ORD00433,TEA-02,Green sencha 100g,1,2026-08-25 08:27,7.2,CU109,United Kingdom
+ORD00434,CAD-01,Tin caddy,1,2026-08-25 09:44,9.0,CU194,United Kingdom
+ORD00435,TEA-02,Green sencha 100g,3,2026-08-25 17:59,7.2,CU105,United Kingdom
+ORD00435,INF-01,Steel infuser,3,2026-08-25 17:59,4.5,CU105,United Kingdom
+ORD00435,CAD-01,Tin caddy,3,2026-08-25 17:59,9.0,CU105,United Kingdom
+ORD00436,MUG-02,Travel mug,1,2026-08-25 18:00,18.5,CU186,United Kingdom
+ORD00437,CAD-01,Tin caddy,2,2026-08-25 09:05,9.0,CU235,United Kingdom
+ORD00437,POT-01,Glass teapot 1L,1,2026-08-25 09:05,24.0,CU235,United Kingdom
+ORD00438,MUG-02,Travel mug,1,2026-08-25 12:56,18.5,CU117,Ireland
+ORD00438,INF-01,Steel infuser,3,2026-08-25 12:56,4.5,CU117,Ireland
+ORD00438,CAD-01,Tin caddy,2,2026-08-25 12:56,9.0,CU117,Ireland
+ORD00439,MUG-02,Travel mug,1,2026-08-25 10:13,18.5,CU255,United Kingdom
+ORD00440,CAD-01,Tin caddy,3,2026-08-25 19:18,9.0,CU146,United Kingdom
+ORD00441,INF-01,Steel infuser,1,2026-08-25 14:19,4.5,CU126,United Kingdom
+ORD00441,TEA-01,Earl Grey loose tea 100g,2,2026-08-25 14:19,6.5,CU126,United Kingdom
+ORD00441,MUG-01,Stoneware mug,3,2026-08-25 14:19,12.0,CU126,United Kingdom
+ORD00442,TEA-01,Earl Grey loose tea 100g,2,2026-08-25 09:56,6.5,CU183,United Kingdom
+ORD00442,MUG-01,Stoneware mug,2,2026-08-25 09:56,12.0,CU183,United Kingdom
+R00442,MUG-01,Stoneware mug,-2,2026-08-27 09:56,12.0,CU183,United Kingdom
+ORD00443,MUG-01,Stoneware mug,1,2026-08-25 19:16,12.0,CU243,United Kingdom
+ORD00444,INF-01,Steel infuser,2,2026-08-26 09:38,4.5,CU104,United Kingdom
+ORD00445,MUG-02,Travel mug,2,2026-08-26 18:04,18.5,CU193,United Kingdom
+ORD00446,GFT-01,Tea gift box,1,2026-08-26 12:59,32.0,CU175,United Kingdom
+ORD00446,CAD-01,Tin caddy,3,2026-08-26 12:59,9.0,CU175,United Kingdom
+ORD00446,POT-01,Glass teapot 1L,1,2026-08-26 12:59,24.0,CU175,United Kingdom
+ORD00447,CAD-01,Tin caddy,3,2026-08-26 15:21,9.0,CU127,France
+ORD00448,CAD-01,Tin caddy,3,2026-08-26 11:24,9.0,CU194,France
+ORD00448,INF-01,Steel infuser,2,2026-08-26 11:24,4.5,CU194,France
+ORD00449,POT-01,Glass teapot 1L,3,2026-08-26 08:23,24.0,CU212,United Kingdom
+ORD00450,MUG-02,Travel mug,2,2026-08-26 15:15,18.5,CU112,United Kingdom
+ORD00450,TEA-01,Earl Grey loose tea 100g,1,2026-08-26 15:15,6.5,CU112,United Kingdom
+ORD00450,TEA-02,Green sencha 100g,2,2026-08-26 15:15,7.2,CU112,United Kingdom
+ORD00451,GFT-01,Tea gift box,2,2026-08-26 11:46,32.0,CU226,United Kingdom
+ORD00452,MUG-01,Stoneware mug,3,2026-08-26 12:55,12.0,CU164,Ireland
+ORD00452,CAD-01,Tin caddy,3,2026-08-26 12:55,9.0,CU164,Ireland
+ORD00452,GFT-01,Tea gift box,1,2026-08-26 12:55,32.0,CU164,Ireland
+ORD00453,MUG-02,Travel mug,2,2026-08-27 09:17,18.5,CU131,United Kingdom
+ORD00453,CAD-01,Tin caddy,2,2026-08-27 09:17,9.0,CU131,United Kingdom
+ORD00453,INF-01,Steel infuser,3,2026-08-27 09:17,4.5,CU131,United Kingdom
+ORD00454,MUG-02,Travel mug,1,2026-08-27 18:35,18.5,CU220,United Kingdom
+ORD00455,TEA-02,Green sencha 100g,2,2026-08-27 15:30,7.2,CU128,Ireland
+ORD00455,GFT-01,Tea gift box,1,2026-08-27 15:30,32.0,CU128,Ireland
+ORD00455,TEA-01,Earl Grey loose tea 100g,1,2026-08-27 15:30,6.5,CU128,Ireland
+ORD00456,INF-01,Steel infuser,3,2026-08-27 19:59,4.5,CU129,United Kingdom
+ORD00456,GFT-01,Tea gift box,2,2026-08-27 19:59,32.0,CU129,United Kingdom
+ORD00456,TEA-01,Earl Grey loose tea 100g,1,2026-08-27 19:59,6.5,CU129,United Kingdom
+ORD00457,TEA-01,Earl Grey loose tea 100g,3,2026-08-27 12:32,6.5,CU121,United Kingdom
+ORD00458,INF-01,Steel infuser,3,2026-08-27 14:55,4.5,CU132,United Kingdom
+ORD00458,GFT-01,Tea gift box,2,2026-08-27 14:55,32.0,CU132,United Kingdom
+ORD00459,MUG-01,Stoneware mug,2,2026-08-27 12:06,12.0,CU158,United Kingdom
+ORD00459,CAD-01,Tin caddy,2,2026-08-27 12:06,9.0,CU158,United Kingdom
+ORD00459,MUG-02,Travel mug,2,2026-08-27 12:06,18.5,CU158,United Kingdom
+ORD00460,GFT-01,Tea gift box,2,2026-08-27 14:08,32.0,CU196,United Kingdom
+ORD00460,TEA-01,Earl Grey loose tea 100g,3,2026-08-27 14:08,6.5,CU196,United Kingdom
+ORD00460,INF-01,Steel infuser,1,2026-08-27 14:08,4.5,CU196,United Kingdom
+ORD00461,INF-01,Steel infuser,2,2026-08-27 12:45,4.5,CU214,Ireland
+ORD00462,CAD-01,Tin caddy,1,2026-08-27 12:41,9.0,CU255,United Kingdom
+ORD00462,GFT-01,Tea gift box,2,2026-08-27 12:41,32.0,CU255,United Kingdom
+ORD00463,TEA-02,Green sencha 100g,2,2026-08-27 09:29,7.2,CU258,United Kingdom
+ORD00464,POT-01,Glass teapot 1L,1,2026-08-27 13:11,24.0,CU228,Ireland
+ORD00465,POT-01,Glass teapot 1L,2,2026-08-27 15:43,24.0,CU194,United Kingdom
+ORD00465,MUG-01,Stoneware mug,3,2026-08-27 15:43,12.0,CU194,United Kingdom
+ORD00465,INF-01,Steel infuser,2,2026-08-27 15:43,4.5,CU194,United Kingdom
+ORD00466,MUG-01,Stoneware mug,3,2026-08-27 13:18,12.0,CU244,United Kingdom
+ORD00467,TEA-02,Green sencha 100g,3,2026-08-28 17:06,7.2,CU131,United Kingdom
+ORD00468,TEA-01,Earl Grey loose tea 100g,3,2026-08-28 18:09,6.5,CU121,United Kingdom
+ORD00469,MUG-02,Travel mug,2,2026-08-28 09:19,18.5,CU157,United Kingdom
+ORD00469,TEA-01,Earl Grey loose tea 100g,2,2026-08-28 09:19,6.5,CU157,United Kingdom
+ORD00469,CAD-01,Tin caddy,3,2026-08-28 09:19,9.0,CU157,United Kingdom
+ORD00470,MUG-02,Travel mug,1,2026-08-28 12:59,18.5,CU204,United Kingdom
+ORD00470,TEA-02,Green sencha 100g,3,2026-08-28 12:59,7.2,CU204,United Kingdom
+ORD00471,TEA-02,Green sencha 100g,2,2026-08-28 17:17,7.2,CU163,Ireland
+R00471,TEA-02,Green sencha 100g,-2,2026-08-30 17:17,7.2,CU163,Ireland
+ORD00472,TEA-02,Green sencha 100g,1,2026-08-28 12:32,7.2,CU259,United Kingdom
+ORD00473,POT-01,Glass teapot 1L,2,2026-08-28 15:15,24.0,CU158,United Kingdom
+ORD00473,INF-01,Steel infuser,1,2026-08-28 15:15,4.5,CU158,United Kingdom
+ORD00474,MUG-02,Travel mug,1,2026-08-28 12:55,18.5,CU132,United Kingdom
+ORD00474,GFT-01,Tea gift box,3,2026-08-28 12:55,32.0,CU132,United Kingdom
+ORD00474,INF-01,Steel infuser,1,2026-08-28 12:55,4.5,CU132,United Kingdom
+ORD00475,TEA-02,Green sencha 100g,3,2026-08-28 16:57,7.2,CU241,United Kingdom
+ORD00475,INF-01,Steel infuser,1,2026-08-28 16:57,4.5,CU241,United Kingdom
+ORD00475,GFT-01,Tea gift box,2,2026-08-28 16:57,32.0,CU241,United Kingdom
+ORD00476,TEA-02,Green sencha 100g,1,2026-08-29 13:05,7.2,CU192,United Kingdom
+ORD00477,CAD-01,Tin caddy,3,2026-08-29 17:25,9.0,CU192,United Kingdom
+ORD00477,INF-01,Steel infuser,2,2026-08-29 17:25,4.5,CU192,United Kingdom
+ORD00478,TEA-01,Earl Grey loose tea 100g,1,2026-08-31 13:09,6.5,CU157,United Kingdom
+ORD00479,MUG-02,Travel mug,2,2026-08-31 10:11,18.5,CU114,United Kingdom
+ORD00479,GFT-01,Tea gift box,2,2026-08-31 10:11,32.0,CU114,United Kingdom
+ORD00479,POT-01,Glass teapot 1L,2,2026-08-31 10:11,24.0,CU114,United Kingdom
+ORD00480,TEA-02,Green sencha 100g,2,2026-08-31 10:52,7.2,CU168,United Kingdom
+ORD00480,GFT-01,Tea gift box,2,2026-08-31 10:52,32.0,CU168,United Kingdom
+ORD00480,MUG-02,Travel mug,3,2026-08-31 10:52,18.5,CU168,United Kingdom
+ORD00481,TEA-02,Green sencha 100g,3,2026-08-31 15:47,7.2,CU161,Ireland
+ORD00481,MUG-02,Travel mug,2,2026-08-31 15:47,18.5,CU161,Ireland
+ORD00481,INF-01,Steel infuser,1,2026-08-31 15:47,4.5,CU161,Ireland
+ORD00482,CAD-01,Tin caddy,2,2026-08-31 14:57,9.0,CU133,United Kingdom
+ORD00482,TEA-02,Green sencha 100g,3,2026-08-31 14:57,7.2,CU133,United Kingdom
+ORD00482,MUG-02,Travel mug,1,2026-08-31 14:57,18.5,CU133,United Kingdom
+R00482,MUG-02,Travel mug,-1,2026-09-02 14:57,18.5,CU133,United Kingdom
+ORD00483,INF-01,Steel infuser,3,2026-08-31 14:36,4.5,CU228,United Kingdom
+ORD00483,POT-01,Glass teapot 1L,2,2026-08-31 14:36,24.0,CU228,United Kingdom
+ORD00484,MUG-01,Stoneware mug,3,2026-08-31 10:10,12.0,CU104,United Kingdom
+ORD00484,TEA-02,Green sencha 100g,2,2026-08-31 10:10,7.2,CU104,United Kingdom
+ORD00485,POT-01,Glass teapot 1L,1,2026-08-31 13:58,24.0,CU257,United Kingdom
+ORD00485,TEA-02,Green sencha 100g,2,2026-08-31 13:58,7.2,CU257,United Kingdom
+ORD00486,INF-01,Steel infuser,2,2026-09-01 18:15,4.5,CU205,United Kingdom
+ORD00487,TEA-01,Earl Grey loose tea 100g,1,2026-09-01 18:16,6.5,CU212,United Kingdom
+ORD00488,TEA-01,Earl Grey loose tea 100g,2,2026-09-01 08:11,6.5,CU236,United Kingdom
+ORD00489,POT-01,Glass teapot 1L,2,2026-09-01 15:23,24.0,CU131,Ireland
+ORD00489,MUG-02,Travel mug,2,2026-09-01 15:23,18.5,CU131,Ireland
+ORD00490,POT-01,Glass teapot 1L,1,2026-09-02 08:44,24.0,CU199,France
+R00490,POT-01,Glass teapot 1L,-1,2026-09-04 08:44,24.0,CU199,France
+ORD00491,CAD-01,Tin caddy,2,2026-09-02 14:55,9.0,CU182,United Kingdom
+ORD00491,MUG-02,Travel mug,3,2026-09-02 14:55,18.5,CU182,United Kingdom
+ORD00491,INF-01,Steel infuser,2,2026-09-02 14:55,4.5,CU182,United Kingdom
+ORD00492,GFT-01,Tea gift box,2,2026-09-02 14:45,32.0,CU156,United Kingdom
+ORD00493,MUG-01,Stoneware mug,3,2026-09-02 12:17,12.0,CU201,United Kingdom
+ORD00493,TEA-01,Earl Grey loose tea 100g,1,2026-09-02 12:17,6.5,CU201,United Kingdom
+ORD00493,INF-01,Steel infuser,2,2026-09-02 12:17,4.5,CU201,United Kingdom
+R00493,INF-01,Steel infuser,-2,2026-09-04 12:17,4.5,CU201,United Kingdom
+ORD00494,CAD-01,Tin caddy,1,2026-09-02 08:15,9.0,CU116,Ireland
+ORD00495,INF-01,Steel infuser,1,2026-09-02 16:28,4.5,CU203,Ireland
+ORD00495,MUG-02,Travel mug,1,2026-09-02 16:28,18.5,CU203,Ireland
+ORD00496,TEA-01,Earl Grey loose tea 100g,3,2026-09-02 19:18,6.5,CU207,United Kingdom
+ORD00496,MUG-01,Stoneware mug,1,2026-09-02 19:18,12.0,CU207,United Kingdom
+ORD00497,CAD-01,Tin caddy,1,2026-09-02 11:19,9.0,CU193,United Kingdom
+ORD00497,GFT-01,Tea gift box,3,2026-09-02 11:19,32.0,CU193,United Kingdom
+ORD00498,CAD-01,Tin caddy,2,2026-09-03 17:11,9.0,CU190,United Kingdom
+ORD00498,INF-01,Steel infuser,2,2026-09-03 17:11,4.5,CU190,United Kingdom
+ORD00498,GFT-01,Tea gift box,1,2026-09-03 17:11,32.0,CU190,United Kingdom
+ORD00499,MUG-01,Stoneware mug,1,2026-09-03 10:42,12.0,CU159,United Kingdom
+ORD00500,GFT-01,Tea gift box,1,2026-09-03 10:59,32.0,CU167,United Kingdom
+ORD00500,INF-01,Steel infuser,1,2026-09-03 10:59,4.5,CU167,United Kingdom
+ORD00501,CAD-01,Tin caddy,2,2026-09-03 09:49,9.0,CU233,United Kingdom
+ORD00501,TEA-02,Green sencha 100g,1,2026-09-03 09:49,7.2,CU233,United Kingdom
+ORD00502,MUG-01,Stoneware mug,1,2026-09-03 14:28,12.0,CU206,United Kingdom
+ORD00503,TEA-01,Earl Grey loose tea 100g,1,2026-09-03 19:24,6.5,CU248,United Kingdom
+ORD00503,MUG-02,Travel mug,3,2026-09-03 19:24,18.5,CU248,United Kingdom
+ORD00503,CAD-01,Tin caddy,3,2026-09-03 19:24,9.0,CU248,United Kingdom
+ORD00504,GFT-01,Tea gift box,2,2026-09-03 10:48,32.0,CU109,United Kingdom
+ORD00504,MUG-01,Stoneware mug,1,2026-09-03 10:48,12.0,CU109,United Kingdom
+ORD00504,INF-01,Steel infuser,3,2026-09-03 10:48,4.5,CU109,United Kingdom
+ORD00505,TEA-01,Earl Grey loose tea 100g,3,2026-09-04 12:35,6.5,CU188,United Kingdom
+ORD00505,TEA-02,Green sencha 100g,3,2026-09-04 12:35,7.2,CU188,United Kingdom
+ORD00506,GFT-01,Tea gift box,2,2026-09-04 19:52,32.0,CU170,United Kingdom
+ORD00506,MUG-02,Travel mug,1,2026-09-04 19:52,18.5,CU170,United Kingdom
+ORD00506,POT-01,Glass teapot 1L,2,2026-09-04 19:52,24.0,CU170,United Kingdom
+ORD00507,MUG-02,Travel mug,1,2026-09-04 08:09,18.5,CU129,Ireland
+ORD00507,TEA-01,Earl Grey loose tea 100g,2,2026-09-04 08:09,6.5,CU129,Ireland
+ORD00508,MUG-02,Travel mug,1,2026-09-04 10:33,18.5,CU186,United Kingdom
+ORD00508,TEA-01,Earl Grey loose tea 100g,2,2026-09-04 10:33,6.5,CU186,United Kingdom
+ORD00508,CAD-01,Tin caddy,3,2026-09-04 10:33,9.0,CU186,United Kingdom
+R00508,CAD-01,Tin caddy,-3,2026-09-06 10:33,9.0,CU186,United Kingdom
+ORD00509,TEA-01,Earl Grey loose tea 100g,3,2026-09-04 10:17,6.5,CU206,United Kingdom
+ORD00509,CAD-01,Tin caddy,3,2026-09-04 10:17,9.0,CU206,United Kingdom
+ORD00509,GFT-01,Tea gift box,1,2026-09-04 10:17,32.0,CU206,United Kingdom
+ORD00510,POT-01,Glass teapot 1L,1,2026-09-04 17:50,24.0,CU117,United Kingdom
+ORD00510,TEA-01,Earl Grey loose tea 100g,3,2026-09-04 17:50,6.5,CU117,United Kingdom
+ORD00510,INF-01,Steel infuser,1,2026-09-04 17:50,4.5,CU117,United Kingdom
+ORD00511,MUG-02,Travel mug,1,2026-09-04 15:32,18.5,CU121,United Kingdom
+ORD00512,GFT-01,Tea gift box,2,2026-09-04 16:49,32.0,CU254,United Kingdom
+ORD00512,TEA-01,Earl Grey loose tea 100g,2,2026-09-04 16:49,6.5,CU254,United Kingdom
+ORD00512,MUG-01,Stoneware mug,3,2026-09-04 16:49,12.0,CU254,United Kingdom
+ORD00513,GFT-01,Tea gift box,1,2026-09-04 08:39,32.0,CU102,United Kingdom
+ORD00513,POT-01,Glass teapot 1L,3,2026-09-04 08:39,24.0,CU102,United Kingdom
+ORD00514,TEA-01,Earl Grey loose tea 100g,1,2026-09-05 18:25,6.5,CU108,United Kingdom
+ORD00514,POT-01,Glass teapot 1L,3,2026-09-05 18:25,24.0,CU108,United Kingdom
+ORD00515,MUG-02,Travel mug,2,2026-09-07 12:57,18.5,CU227,United Kingdom
+ORD00515,GFT-01,Tea gift box,2,2026-09-07 12:57,32.0,CU227,United Kingdom
+ORD00515,TEA-01,Earl Grey loose tea 100g,2,2026-09-07 12:57,6.5,CU227,United Kingdom
+ORD00516,MUG-02,Travel mug,2,2026-09-07 18:46,18.5,CU210,United Kingdom
+ORD00516,INF-01,Steel infuser,1,2026-09-07 18:46,4.5,CU210,United Kingdom
+ORD00516,CAD-01,Tin caddy,3,2026-09-07 18:46,9.0,CU210,United Kingdom
+ORD00517,MUG-02,Travel mug,2,2026-09-07 15:26,18.5,CU119,United Kingdom
+ORD00517,TEA-01,Earl Grey loose tea 100g,2,2026-09-07 15:26,6.5,CU119,United Kingdom
+R00517,TEA-01,Earl Grey loose tea 100g,-2,2026-09-09 15:26,6.5,CU119,United Kingdom
+ORD00518,MUG-02,Travel mug,3,2026-09-07 15:55,18.5,CU246,United Kingdom
+ORD00518,TEA-02,Green sencha 100g,2,2026-09-07 15:55,7.2,CU246,United Kingdom
+ORD00519,MUG-01,Stoneware mug,1,2026-09-07 13:29,12.0,CU159,United Kingdom
+ORD00519,TEA-02,Green sencha 100g,1,2026-09-07 13:29,7.2,CU159,United Kingdom
+ORD00520,TEA-02,Green sencha 100g,1,2026-09-07 15:06,7.2,CU148,United Kingdom
+ORD00520,GFT-01,Tea gift box,2,2026-09-07 15:06,32.0,CU148,United Kingdom
+ORD00520,POT-01,Glass teapot 1L,1,2026-09-07 15:06,24.0,CU148,United Kingdom
+ORD00521,GFT-01,Tea gift box,2,2026-09-07 09:19,32.0,CU220,United Kingdom
+ORD00521,INF-01,Steel infuser,1,2026-09-07 09:19,4.5,CU220,United Kingdom
+ORD00521,TEA-02,Green sencha 100g,2,2026-09-07 09:19,7.2,CU220,United Kingdom
+ORD00522,TEA-01,Earl Grey loose tea 100g,2,2026-09-07 08:01,6.5,CU210,United Kingdom
+ORD00523,MUG-02,Travel mug,2,2026-09-07 11:38,18.5,CU205,United Kingdom
+R00523,MUG-02,Travel mug,-2,2026-09-09 11:38,18.5,CU205,United Kingdom
+ORD00524,POT-01,Glass teapot 1L,1,2026-09-08 17:39,24.0,CU111,United Kingdom
+ORD00524,TEA-01,Earl Grey loose tea 100g,1,2026-09-08 17:39,6.5,CU111,United Kingdom
+ORD00525,TEA-02,Green sencha 100g,2,2026-09-08 12:44,7.2,CU210,United Kingdom
+ORD00525,MUG-01,Stoneware mug,1,2026-09-08 12:44,12.0,CU210,United Kingdom
+R00525,MUG-01,Stoneware mug,-1,2026-09-10 12:44,12.0,CU210,United Kingdom
+ORD00526,TEA-02,Green sencha 100g,1,2026-09-08 17:51,7.2,CU251,France
+ORD00527,CAD-01,Tin caddy,3,2026-09-08 11:26,9.0,CU249,Ireland
+ORD00527,INF-01,Steel infuser,1,2026-09-08 11:26,4.5,CU249,Ireland
+ORD00527,TEA-01,Earl Grey loose tea 100g,1,2026-09-08 11:26,6.5,CU249,Ireland
+ORD00528,MUG-01,Stoneware mug,3,2026-09-08 14:50,12.0,CU117,United Kingdom
+ORD00528,MUG-02,Travel mug,2,2026-09-08 14:50,18.5,CU117,United Kingdom
+ORD00528,CAD-01,Tin caddy,2,2026-09-08 14:50,9.0,CU117,United Kingdom
+ORD00529,GFT-01,Tea gift box,3,2026-09-08 08:47,32.0,CU213,United Kingdom
+ORD00529,MUG-01,Stoneware mug,3,2026-09-08 08:47,12.0,CU213,United Kingdom
+ORD00529,TEA-01,Earl Grey loose tea 100g,2,2026-09-08 08:47,6.5,CU213,United Kingdom
+ORD00530,MUG-02,Travel mug,2,2026-09-08 16:53,18.5,CU178,France
+ORD00530,POT-01,Glass teapot 1L,3,2026-09-08 16:53,24.0,CU178,France
+ORD00531,POT-01,Glass teapot 1L,3,2026-09-08 12:27,24.0,CU120,United Kingdom
+ORD00532,POT-01,Glass teapot 1L,3,2026-09-08 15:13,24.0,CU142,Ireland
+ORD00532,MUG-02,Travel mug,2,2026-09-08 15:13,18.5,CU142,Ireland
+ORD00533,INF-01,Steel infuser,2,2026-09-09 12:42,4.5,CU224,United Kingdom
+ORD00534,TEA-02,Green sencha 100g,2,2026-09-09 12:32,7.2,CU243,Ireland
+ORD00535,MUG-02,Travel mug,2,2026-09-09 18:42,18.5,CU127,United Kingdom
+ORD00535,POT-01,Glass teapot 1L,3,2026-09-09 18:42,24.0,CU127,United Kingdom
+ORD00536,POT-01,Glass teapot 1L,2,2026-09-09 16:05,24.0,CU204,United Kingdom
+ORD00537,GFT-01,Tea gift box,1,2026-09-09 08:46,32.0,CU233,United Kingdom
+ORD00538,GFT-01,Tea gift box,3,2026-09-09 13:28,32.0,CU227,United Kingdom
+ORD00538,INF-01,Steel infuser,2,2026-09-09 13:28,4.5,CU227,United Kingdom
+ORD00539,MUG-01,Stoneware mug,3,2026-09-09 18:03,12.0,CU123,United Kingdom
+ORD00539,MUG-02,Travel mug,3,2026-09-09 18:03,18.5,CU123,United Kingdom
+ORD00540,POT-01,Glass teapot 1L,1,2026-09-10 11:24,24.0,CU141,United Kingdom
+ORD00540,MUG-02,Travel mug,1,2026-09-10 11:24,18.5,CU141,United Kingdom
+ORD00540,CAD-01,Tin caddy,2,2026-09-10 11:24,9.0,CU141,United Kingdom
+ORD00541,CAD-01,Tin caddy,2,2026-09-10 18:07,9.0,CU112,Ireland
+ORD00541,GFT-01,Tea gift box,1,2026-09-10 18:07,32.0,CU112,Ireland
+ORD00541,TEA-01,Earl Grey loose tea 100g,2,2026-09-10 18:07,6.5,CU112,Ireland
+ORD00542,MUG-02,Travel mug,1,2026-09-10 13:03,18.5,CU166,United Kingdom
+R00542,MUG-02,Travel mug,-1,2026-09-12 13:03,18.5,CU166,United Kingdom
+ORD00542,TEA-01,Earl Grey loose tea 100g,3,2026-09-10 13:03,6.5,CU166,United Kingdom
+ORD00543,TEA-01,Earl Grey loose tea 100g,1,2026-09-10 18:45,6.5,CU127,France
+ORD00543,INF-01,Steel infuser,1,2026-09-10 18:45,4.5,CU127,France
+ORD00544,MUG-01,Stoneware mug,1,2026-09-10 08:43,12.0,CU181,Ireland
+ORD00544,GFT-01,Tea gift box,3,2026-09-10 08:43,32.0,CU181,Ireland
+ORD00544,INF-01,Steel infuser,3,2026-09-10 08:43,4.5,CU181,Ireland
+ORD00545,TEA-02,Green sencha 100g,2,2026-09-10 16:00,7.2,CU120,United Kingdom
+ORD00545,CAD-01,Tin caddy,3,2026-09-10 16:00,9.0,CU120,United Kingdom
+ORD00545,TEA-01,Earl Grey loose tea 100g,1,2026-09-10 16:00,6.5,CU120,United Kingdom
+ORD00546,GFT-01,Tea gift box,2,2026-09-10 15:45,32.0,CU163,Ireland
+ORD00547,CAD-01,Tin caddy,1,2026-09-10 13:21,9.0,CU235,United Kingdom
+ORD00548,TEA-02,Green sencha 100g,2,2026-09-10 17:24,7.2,CU234,United Kingdom
+ORD00548,CAD-01,Tin caddy,3,2026-09-10 17:24,9.0,CU234,United Kingdom
+ORD00549,MUG-01,Stoneware mug,2,2026-09-10 08:32,12.0,CU223,Ireland
+R00549,MUG-01,Stoneware mug,-2,2026-09-12 08:32,12.0,CU223,Ireland
+ORD00550,INF-01,Steel infuser,2,2026-09-10 13:05,4.5,CU223,United Kingdom
+ORD00550,TEA-02,Green sencha 100g,1,2026-09-10 13:05,7.2,CU223,United Kingdom
+ORD00551,GFT-01,Tea gift box,2,2026-09-11 08:24,32.0,CU195,United Kingdom
+ORD00551,MUG-01,Stoneware mug,3,2026-09-11 08:24,12.0,CU195,United Kingdom
+R00551,MUG-01,Stoneware mug,-3,2026-09-13 08:24,12.0,CU195,United Kingdom
+ORD00551,MUG-02,Travel mug,2,2026-09-11 08:24,18.5,CU195,United Kingdom
+ORD00552,INF-01,Steel infuser,3,2026-09-11 08:24,4.5,CU185,United Kingdom
+ORD00553,TEA-01,Earl Grey loose tea 100g,3,2026-09-11 08:07,6.5,CU112,Ireland
+ORD00554,CAD-01,Tin caddy,1,2026-09-11 09:23,9.0,CU136,United Kingdom
+ORD00554,MUG-02,Travel mug,1,2026-09-11 09:23,18.5,CU136,United Kingdom
+ORD00555,CAD-01,Tin caddy,1,2026-09-11 10:22,9.0,CU114,United Kingdom
+ORD00556,POT-01,Glass teapot 1L,1,2026-09-11 19:50,24.0,CU155,France
+ORD00556,TEA-02,Green sencha 100g,2,2026-09-11 19:50,7.2,CU155,France
+ORD00557,TEA-02,Green sencha 100g,1,2026-09-12 17:29,7.2,CU160,United Kingdom
+ORD00558,MUG-01,Stoneware mug,1,2026-09-12 10:12,12.0,CU203,United Kingdom
+ORD00559,TEA-01,Earl Grey loose tea 100g,1,2026-09-12 09:47,6.5,CU237,Ireland
+ORD00560,POT-01,Glass teapot 1L,3,2026-09-12 08:36,24.0,CU107,United Kingdom
+ORD00560,MUG-02,Travel mug,2,2026-09-12 08:36,18.5,CU107,United Kingdom
+ORD00560,MUG-01,Stoneware mug,1,2026-09-12 08:36,12.0,CU107,United Kingdom
+ORD00561,INF-01,Steel infuser,1,2026-09-12 19:31,4.5,CU186,Ireland
+ORD00562,TEA-01,Earl Grey loose tea 100g,1,2026-09-14 08:49,6.5,CU220,United Kingdom
+ORD00563,CAD-01,Tin caddy,3,2026-09-14 19:55,9.0,CU256,United Kingdom
+ORD00563,MUG-02,Travel mug,2,2026-09-14 19:55,18.5,CU256,United Kingdom
+ORD00564,POT-01,Glass teapot 1L,2,2026-09-14 10:49,24.0,CU168,United Kingdom
+ORD00565,POT-01,Glass teapot 1L,2,2026-09-14 19:05,24.0,CU108,United Kingdom
+ORD00566,TEA-01,Earl Grey loose tea 100g,3,2026-09-14 11:08,6.5,CU110,United Kingdom
+ORD00567,MUG-01,Stoneware mug,1,2026-09-14 11:09,12.0,CU105,United Kingdom
+ORD00567,POT-01,Glass teapot 1L,1,2026-09-14 11:09,24.0,CU105,United Kingdom
+ORD00568,POT-01,Glass teapot 1L,3,2026-09-14 18:19,24.0,CU243,Ireland
+ORD00568,TEA-02,Green sencha 100g,3,2026-09-14 18:19,7.2,CU243,Ireland
+ORD00568,MUG-01,Stoneware mug,2,2026-09-14 18:19,12.0,CU243,Ireland
+ORD00569,POT-01,Glass teapot 1L,2,2026-09-14 08:26,24.0,CU214,United Kingdom
+ORD00569,CAD-01,Tin caddy,3,2026-09-14 08:26,9.0,CU214,United Kingdom
+ORD00570,INF-01,Steel infuser,2,2026-09-15 18:02,4.5,CU248,Ireland
+ORD00570,CAD-01,Tin caddy,1,2026-09-15 18:02,9.0,CU248,Ireland
+ORD00571,TEA-01,Earl Grey loose tea 100g,1,2026-09-15 16:01,6.5,CU211,United Kingdom
+ORD00571,MUG-02,Travel mug,1,2026-09-15 16:01,18.5,CU211,United Kingdom
+ORD00571,GFT-01,Tea gift box,2,2026-09-15 16:01,32.0,CU211,United Kingdom
+ORD00572,POT-01,Glass teapot 1L,3,2026-09-15 12:25,24.0,CU186,Ireland
+ORD00573,TEA-02,Green sencha 100g,2,2026-09-15 16:54,7.2,CU214,United Kingdom
+ORD00573,INF-01,Steel infuser,1,2026-09-15 16:54,4.5,CU214,United Kingdom
+ORD00573,MUG-01,Stoneware mug,3,2026-09-15 16:54,12.0,CU214,United Kingdom
+ORD00574,CAD-01,Tin caddy,2,2026-09-15 17:54,9.0,CU193,United Kingdom
+ORD00575,CAD-01,Tin caddy,1,2026-09-16 08:34,9.0,CU224,Ireland
+ORD00575,INF-01,Steel infuser,3,2026-09-16 08:34,4.5,CU224,Ireland
+ORD00576,POT-01,Glass teapot 1L,2,2026-09-16 11:16,24.0,CU244,United Kingdom
+ORD00576,MUG-02,Travel mug,1,2026-09-16 11:16,18.5,CU244,United Kingdom
+ORD00577,MUG-02,Travel mug,3,2026-09-16 18:13,18.5,CU254,United Kingdom
+ORD00577,TEA-01,Earl Grey loose tea 100g,3,2026-09-16 18:13,6.5,CU254,United Kingdom
+ORD00577,GFT-01,Tea gift box,3,2026-09-16 18:13,32.0,CU254,United Kingdom
+ORD00578,CAD-01,Tin caddy,1,2026-09-17 08:18,9.0,CU148,United Kingdom
+ORD00578,TEA-02,Green sencha 100g,3,2026-09-17 08:18,7.2,CU148,United Kingdom
+ORD00578,GFT-01,Tea gift box,1,2026-09-17 08:18,32.0,CU148,United Kingdom
+ORD00579,INF-01,Steel infuser,2,2026-09-17 15:41,4.5,CU225,United Kingdom
+ORD00579,MUG-01,Stoneware mug,3,2026-09-17 15:41,12.0,CU225,United Kingdom
+ORD00580,CAD-01,Tin caddy,1,2026-09-17 16:26,9.0,CU229,United Kingdom
+R00580,CAD-01,Tin caddy,-1,2026-09-19 16:26,9.0,CU229,United Kingdom
+ORD00580,POT-01,Glass teapot 1L,2,2026-09-17 16:26,24.0,CU229,United Kingdom
+ORD00580,INF-01,Steel infuser,1,2026-09-17 16:26,4.5,CU229,United Kingdom
+ORD00581,CAD-01,Tin caddy,1,2026-09-17 08:36,9.0,CU141,United Kingdom
+ORD00581,MUG-01,Stoneware mug,2,2026-09-17 08:36,12.0,CU141,United Kingdom
+ORD00581,TEA-01,Earl Grey loose tea 100g,2,2026-09-17 08:36,6.5,CU141,United Kingdom
+ORD00582,POT-01,Glass teapot 1L,3,2026-09-17 16:46,24.0,CU164,United Kingdom
+ORD00582,TEA-02,Green sencha 100g,3,2026-09-17 16:46,7.2,CU164,United Kingdom
+ORD00582,MUG-01,Stoneware mug,3,2026-09-17 16:46,12.0,CU164,United Kingdom
+ORD00583,POT-01,Glass teapot 1L,2,2026-09-17 08:24,24.0,CU253,United Kingdom
+ORD00584,CAD-01,Tin caddy,1,2026-09-17 16:07,9.0,CU140,United Kingdom
+ORD00585,INF-01,Steel infuser,3,2026-09-17 19:20,4.5,CU127,United Kingdom
+ORD00586,INF-01,Steel infuser,3,2026-09-17 11:50,4.5,CU159,United Kingdom
+ORD00587,CAD-01,Tin caddy,2,2026-09-17 11:25,9.0,CU217,France
+ORD00588,GFT-01,Tea gift box,2,2026-09-18 08:22,32.0,CU142,United Kingdom
+ORD00588,INF-01,Steel infuser,1,2026-09-18 08:22,4.5,CU142,United Kingdom
+ORD00588,TEA-01,Earl Grey loose tea 100g,2,2026-09-18 08:22,6.5,CU142,United Kingdom
+ORD00589,TEA-02,Green sencha 100g,1,2026-09-18 10:36,7.2,CU134,Ireland
+ORD00589,TEA-01,Earl Grey loose tea 100g,2,2026-09-18 10:36,6.5,CU134,Ireland
+ORD00590,INF-01,Steel infuser,1,2026-09-18 15:30,4.5,CU214,United Kingdom
+ORD00590,TEA-01,Earl Grey loose tea 100g,2,2026-09-18 15:30,6.5,CU214,United Kingdom
+ORD00590,CAD-01,Tin caddy,2,2026-09-18 15:30,9.0,CU214,United Kingdom
+ORD00591,TEA-01,Earl Grey loose tea 100g,1,2026-09-18 14:44,6.5,CU257,United Kingdom
+ORD00591,POT-01,Glass teapot 1L,2,2026-09-18 14:44,24.0,CU257,United Kingdom
+ORD00592,TEA-01,Earl Grey loose tea 100g,1,2026-09-18 11:57,6.5,CU151,United Kingdom
+ORD00592,TEA-02,Green sencha 100g,2,2026-09-18 11:57,7.2,CU151,United Kingdom
+ORD00593,CAD-01,Tin caddy,1,2026-09-18 19:17,9.0,CU120,Ireland
+ORD00594,MUG-01,Stoneware mug,2,2026-09-18 10:19,12.0,CU101,Ireland
+ORD00594,INF-01,Steel infuser,1,2026-09-18 10:19,4.5,CU101,Ireland
+ORD00595,MUG-01,Stoneware mug,2,2026-09-18 18:53,12.0,CU168,United Kingdom
+ORD00595,TEA-02,Green sencha 100g,1,2026-09-18 18:53,7.2,CU168,United Kingdom
+ORD00595,POT-01,Glass teapot 1L,3,2026-09-18 18:53,24.0,CU168,United Kingdom
+ORD00596,INF-01,Steel infuser,3,2026-09-19 08:07,4.5,CU219,United Kingdom
+ORD00596,TEA-01,Earl Grey loose tea 100g,1,2026-09-19 08:07,6.5,CU219,United Kingdom
+ORD00596,MUG-02,Travel mug,3,2026-09-19 08:07,18.5,CU219,United Kingdom
+ORD00597,INF-01,Steel infuser,2,2026-09-19 16:59,4.5,CU257,United Kingdom
+ORD00598,INF-01,Steel infuser,3,2026-09-21 16:20,4.5,CU135,United Kingdom
+ORD00598,MUG-02,Travel mug,1,2026-09-21 16:20,18.5,CU135,United Kingdom
+ORD00599,CAD-01,Tin caddy,2,2026-09-21 10:11,9.0,CU153,France
+ORD00600,GFT-01,Tea gift box,2,2026-09-21 19:41,32.0,CU188,United Kingdom
+ORD00600,TEA-01,Earl Grey loose tea 100g,1,2026-09-21 19:41,6.5,CU188,United Kingdom
+ORD00601,MUG-02,Travel mug,3,2026-09-21 15:38,18.5,CU133,United Kingdom
+ORD00601,GFT-01,Tea gift box,3,2026-09-21 15:38,32.0,CU133,United Kingdom
+ORD00602,CAD-01,Tin caddy,1,2026-09-21 19:36,9.0,CU219,United Kingdom
+ORD00602,POT-01,Glass teapot 1L,2,2026-09-21 19:36,24.0,CU219,United Kingdom
+ORD00602,INF-01,Steel infuser,1,2026-09-21 19:36,4.5,CU219,United Kingdom
+ORD00603,POT-01,Glass teapot 1L,1,2026-09-21 11:21,24.0,CU169,United Kingdom
+ORD00603,MUG-02,Travel mug,3,2026-09-21 11:21,18.5,CU169,United Kingdom
+ORD00603,GFT-01,Tea gift box,1,2026-09-21 11:21,32.0,CU169,United Kingdom
+ORD00604,CAD-01,Tin caddy,3,2026-09-21 18:54,9.0,CU153,United Kingdom
+ORD00604,TEA-02,Green sencha 100g,1,2026-09-21 18:54,7.2,CU153,United Kingdom
+ORD00604,GFT-01,Tea gift box,3,2026-09-21 18:54,32.0,CU153,United Kingdom
+ORD00605,CAD-01,Tin caddy,1,2026-09-21 16:45,9.0,CU255,Ireland
+ORD00605,POT-01,Glass teapot 1L,2,2026-09-21 16:45,24.0,CU255,Ireland
+ORD00606,INF-01,Steel infuser,3,2026-09-21 08:06,4.5,CU148,United Kingdom
+ORD00606,MUG-02,Travel mug,3,2026-09-21 08:06,18.5,CU148,United Kingdom
+ORD00607,TEA-02,Green sencha 100g,1,2026-09-22 09:28,7.2,CU101,United Kingdom
+ORD00607,MUG-02,Travel mug,1,2026-09-22 09:28,18.5,CU101,United Kingdom
+ORD00607,CAD-01,Tin caddy,2,2026-09-22 09:28,9.0,CU101,United Kingdom
+ORD00608,MUG-01,Stoneware mug,3,2026-09-22 08:15,12.0,CU128,United Kingdom
+ORD00609,TEA-02,Green sencha 100g,1,2026-09-22 19:21,7.2,CU207,United Kingdom
+ORD00609,MUG-01,Stoneware mug,3,2026-09-22 19:21,12.0,CU207,United Kingdom
+ORD00610,MUG-02,Travel mug,3,2026-09-22 15:42,18.5,CU244,United Kingdom
+ORD00611,TEA-02,Green sencha 100g,2,2026-09-22 16:20,7.2,CU150,Ireland
+ORD00611,INF-01,Steel infuser,1,2026-09-22 16:20,4.5,CU150,Ireland
+ORD00612,MUG-01,Stoneware mug,3,2026-09-22 15:56,12.0,CU241,United Kingdom
+ORD00613,MUG-02,Travel mug,1,2026-09-22 15:55,18.5,CU207,United Kingdom
+ORD00614,MUG-02,Travel mug,1,2026-09-22 18:43,18.5,CU103,United Kingdom
+ORD00614,MUG-01,Stoneware mug,3,2026-09-22 18:43,12.0,CU103,United Kingdom
+ORD00615,POT-01,Glass teapot 1L,2,2026-09-22 17:12,24.0,CU256,France
+ORD00615,INF-01,Steel infuser,2,2026-09-22 17:12,4.5,CU256,France
+ORD00616,MUG-02,Travel mug,2,2026-09-22 17:02,18.5,CU157,United Kingdom
+ORD00616,POT-01,Glass teapot 1L,2,2026-09-22 17:02,24.0,CU157,United Kingdom
+ORD00617,TEA-02,Green sencha 100g,2,2026-09-22 19:44,7.2,CU245,Ireland
+ORD00617,MUG-02,Travel mug,1,2026-09-22 19:44,18.5,CU245,Ireland
+ORD00617,MUG-01,Stoneware mug,1,2026-09-22 19:44,12.0,CU245,Ireland
+ORD00618,GFT-01,Tea gift box,2,2026-09-22 10:11,32.0,CU237,United Kingdom
+ORD00618,TEA-02,Green sencha 100g,2,2026-09-22 10:11,7.2,CU237,United Kingdom
+ORD00619,INF-01,Steel infuser,3,2026-09-23 19:53,4.5,CU221,United Kingdom
+ORD00620,MUG-01,Stoneware mug,2,2026-09-23 13:43,12.0,CU176,United Kingdom
+ORD00621,GFT-01,Tea gift box,1,2026-09-23 11:30,32.0,CU222,United Kingdom
+ORD00621,CAD-01,Tin caddy,1,2026-09-23 11:30,9.0,CU222,United Kingdom
+ORD00622,MUG-02,Travel mug,2,2026-09-23 13:51,18.5,CU115,France
+ORD00622,TEA-02,Green sencha 100g,1,2026-09-23 13:51,7.2,CU115,France
+ORD00622,POT-01,Glass teapot 1L,3,2026-09-23 13:51,24.0,CU115,France
+ORD00623,POT-01,Glass teapot 1L,1,2026-09-23 13:52,24.0,CU244,United Kingdom
+ORD00624,CAD-01,Tin caddy,1,2026-09-23 12:55,9.0,CU186,United Kingdom
+ORD00625,GFT-01,Tea gift box,2,2026-09-23 13:12,32.0,CU141,Ireland
+ORD00625,INF-01,Steel infuser,2,2026-09-23 13:12,4.5,CU141,Ireland
+ORD00625,TEA-01,Earl Grey loose tea 100g,2,2026-09-23 13:12,6.5,CU141,Ireland
+ORD00626,TEA-01,Earl Grey loose tea 100g,2,2026-09-23 13:41,6.5,CU195,United Kingdom
+ORD00627,POT-01,Glass teapot 1L,1,2026-09-23 14:46,24.0,CU142,United Kingdom
+ORD00627,CAD-01,Tin caddy,2,2026-09-23 14:46,9.0,CU142,United Kingdom
+ORD00628,INF-01,Steel infuser,2,2026-09-23 17:01,4.5,CU177,United Kingdom
+ORD00629,POT-01,Glass teapot 1L,3,2026-09-24 08:36,24.0,CU163,Ireland
+ORD00629,CAD-01,Tin caddy,2,2026-09-24 08:36,9.0,CU163,Ireland
+ORD00629,TEA-01,Earl Grey loose tea 100g,1,2026-09-24 08:36,6.5,CU163,Ireland
+ORD00630,GFT-01,Tea gift box,1,2026-09-24 14:02,32.0,CU179,France
+ORD00630,TEA-01,Earl Grey loose tea 100g,3,2026-09-24 14:02,6.5,CU179,France
+ORD00630,POT-01,Glass teapot 1L,1,2026-09-24 14:02,24.0,CU179,France
+ORD00631,GFT-01,Tea gift box,1,2026-09-24 12:07,32.0,CU202,United Kingdom
+ORD00631,CAD-01,Tin caddy,1,2026-09-24 12:07,9.0,CU202,United Kingdom
+ORD00631,TEA-02,Green sencha 100g,3,2026-09-24 12:07,7.2,CU202,United Kingdom
+ORD00632,GFT-01,Tea gift box,2,2026-09-24 13:49,32.0,CU227,United Kingdom
+ORD00632,CAD-01,Tin caddy,3,2026-09-24 13:49,9.0,CU227,United Kingdom
+ORD00633,INF-01,Steel infuser,1,2026-09-24 10:04,4.5,CU247,Ireland
+ORD00633,POT-01,Glass teapot 1L,3,2026-09-24 10:04,24.0,CU247,Ireland
+ORD00634,MUG-02,Travel mug,2,2026-09-24 08:58,18.5,CU250,Ireland
+ORD00634,CAD-01,Tin caddy,1,2026-09-24 08:58,9.0,CU250,Ireland
+ORD00635,INF-01,Steel infuser,2,2026-09-24 14:26,4.5,CU198,United Kingdom
+ORD00635,TEA-02,Green sencha 100g,1,2026-09-24 14:26,7.2,CU198,United Kingdom
+ORD00636,TEA-02,Green sencha 100g,2,2026-09-24 08:07,7.2,CU238,United Kingdom
+ORD00636,GFT-01,Tea gift box,2,2026-09-24 08:07,32.0,CU238,United Kingdom
+ORD00637,POT-01,Glass teapot 1L,3,2026-09-24 19:13,24.0,CU134,United Kingdom
+ORD00637,MUG-02,Travel mug,1,2026-09-24 19:13,18.5,CU134,United Kingdom
+ORD00638,TEA-02,Green sencha 100g,2,2026-09-24 08:32,7.2,CU102,Ireland
+ORD00638,MUG-01,Stoneware mug,1,2026-09-24 08:32,12.0,CU102,Ireland
+ORD00638,INF-01,Steel infuser,3,2026-09-24 08:32,4.5,CU102,Ireland
+ORD00639,MUG-02,Travel mug,3,2026-09-24 10:29,18.5,CU113,United Kingdom
+ORD00640,MUG-02,Travel mug,1,2026-09-24 08:18,18.5,CU159,Ireland
+ORD00641,MUG-02,Travel mug,1,2026-09-24 09:57,18.5,CU114,United Kingdom
+ORD00642,TEA-02,Green sencha 100g,2,2026-09-24 10:33,7.2,CU114,United Kingdom
+ORD00643,TEA-02,Green sencha 100g,2,2026-09-25 13:22,7.2,CU103,Ireland
+ORD00644,INF-01,Steel infuser,1,2026-09-25 17:52,4.5,CU152,United Kingdom
+ORD00645,MUG-02,Travel mug,3,2026-09-25 09:42,18.5,CU155,United Kingdom
+ORD00645,TEA-01,Earl Grey loose tea 100g,2,2026-09-25 09:42,6.5,CU155,United Kingdom
+ORD00646,POT-01,Glass teapot 1L,1,2026-09-25 09:40,24.0,CU138,United Kingdom
+ORD00646,GFT-01,Tea gift box,2,2026-09-25 09:40,32.0,CU138,United Kingdom
+ORD00646,TEA-01,Earl Grey loose tea 100g,2,2026-09-25 09:40,6.5,CU138,United Kingdom
+ORD00647,INF-01,Steel infuser,3,2026-09-25 09:01,4.5,CU107,United Kingdom
+ORD00647,GFT-01,Tea gift box,3,2026-09-25 09:01,32.0,CU107,United Kingdom
+ORD00648,INF-01,Steel infuser,2,2026-09-25 13:41,4.5,CU185,United Kingdom
+ORD00648,TEA-01,Earl Grey loose tea 100g,2,2026-09-25 13:41,6.5,CU185,United Kingdom
+ORD00649,TEA-02,Green sencha 100g,3,2026-09-25 19:32,7.2,CU237,Ireland
+ORD00649,GFT-01,Tea gift box,3,2026-09-25 19:32,32.0,CU237,Ireland
+ORD00649,POT-01,Glass teapot 1L,2,2026-09-25 19:32,24.0,CU237,Ireland
+ORD00650,MUG-02,Travel mug,3,2026-09-25 14:43,18.5,CU133,United Kingdom
+ORD00650,TEA-01,Earl Grey loose tea 100g,2,2026-09-25 14:43,6.5,CU133,United Kingdom
+ORD00650,MUG-01,Stoneware mug,1,2026-09-25 14:43,12.0,CU133,United Kingdom
+ORD00651,POT-01,Glass teapot 1L,3,2026-09-25 08:33,24.0,CU192,United Kingdom
+ORD00651,GFT-01,Tea gift box,3,2026-09-25 08:33,32.0,CU192,United Kingdom
+ORD00652,INF-01,Steel infuser,2,2026-09-25 12:28,4.5,CU152,United Kingdom
+ORD00652,POT-01,Glass teapot 1L,3,2026-09-25 12:28,24.0,CU152,United Kingdom
+R00652,POT-01,Glass teapot 1L,-3,2026-09-27 12:28,24.0,CU152,United Kingdom
+ORD00653,MUG-02,Travel mug,3,2026-09-25 19:59,18.5,CU174,United Kingdom
+ORD00653,TEA-01,Earl Grey loose tea 100g,1,2026-09-25 19:59,6.5,CU174,United Kingdom
+ORD00653,GFT-01,Tea gift box,1,2026-09-25 19:59,32.0,CU174,United Kingdom
+R00653,GFT-01,Tea gift box,-1,2026-09-27 19:59,32.0,CU174,United Kingdom
+ORD00654,POT-01,Glass teapot 1L,3,2026-09-25 11:52,24.0,CU147,United Kingdom
+ORD00655,GFT-01,Tea gift box,3,2026-09-25 18:45,32.0,CU195,United Kingdom
+ORD00655,MUG-02,Travel mug,3,2026-09-25 18:45,18.5,CU195,United Kingdom
+ORD00655,TEA-02,Green sencha 100g,3,2026-09-25 18:45,7.2,CU195,United Kingdom
+ORD00656,POT-01,Glass teapot 1L,3,2026-09-25 08:25,24.0,CU227,United Kingdom
+ORD00657,POT-01,Glass teapot 1L,1,2026-09-25 19:48,24.0,CU238,United Kingdom
+ORD00657,TEA-01,Earl Grey loose tea 100g,1,2026-09-25 19:48,6.5,CU238,United Kingdom
+ORD00658,CAD-01,Tin caddy,2,2026-09-26 09:03,9.0,CU240,United Kingdom
+ORD00659,MUG-02,Travel mug,3,2026-09-26 11:25,18.5,CU245,United Kingdom
+ORD00660,TEA-02,Green sencha 100g,1,2026-09-26 15:23,7.2,CU210,Ireland
+ORD00660,CAD-01,Tin caddy,3,2026-09-26 15:23,9.0,CU210,Ireland
+ORD00661,MUG-02,Travel mug,2,2026-09-26 16:44,18.5,CU104,Ireland
+ORD00661,TEA-02,Green sencha 100g,1,2026-09-26 16:44,7.2,CU104,Ireland
+ORD00661,INF-01,Steel infuser,1,2026-09-26 16:44,4.5,CU104,Ireland
+ORD00662,TEA-01,Earl Grey loose tea 100g,1,2026-09-26 12:35,6.5,CU194,Ireland
+ORD00662,POT-01,Glass teapot 1L,1,2026-09-26 12:35,24.0,CU194,Ireland
+ORD00663,POT-01,Glass teapot 1L,2,2026-09-26 18:31,24.0,CU229,United Kingdom
+ORD00663,MUG-01,Stoneware mug,1,2026-09-26 18:31,12.0,CU229,United Kingdom
+ORD00663,TEA-02,Green sencha 100g,3,2026-09-26 18:31,7.2,CU229,United Kingdom
+ORD00664,MUG-01,Stoneware mug,2,2026-09-26 16:00,12.0,CU224,United Kingdom
+ORD00665,INF-01,Steel infuser,1,2026-09-28 15:43,4.5,CU128,France
+ORD00665,CAD-01,Tin caddy,3,2026-09-28 15:43,9.0,CU128,France
+ORD00665,MUG-02,Travel mug,3,2026-09-28 15:43,18.5,CU128,France
+ORD00666,TEA-01,Earl Grey loose tea 100g,2,2026-09-28 14:10,6.5,CU228,United Kingdom
+ORD00666,GFT-01,Tea gift box,2,2026-09-28 14:10,32.0,CU228,United Kingdom
+ORD00666,INF-01,Steel infuser,3,2026-09-28 14:10,4.5,CU228,United Kingdom
+ORD00667,TEA-01,Earl Grey loose tea 100g,1,2026-09-28 10:43,6.5,CU228,Ireland
+ORD00668,POT-01,Glass teapot 1L,3,2026-09-28 13:13,24.0,CU248,United Kingdom
+ORD00668,CAD-01,Tin caddy,3,2026-09-28 13:13,9.0,CU248,United Kingdom
+ORD00668,INF-01,Steel infuser,2,2026-09-28 13:13,4.5,CU248,United Kingdom
+ORD00669,TEA-02,Green sencha 100g,1,2026-09-28 11:07,7.2,CU159,United Kingdom
+ORD00669,MUG-01,Stoneware mug,2,2026-09-28 11:07,12.0,CU159,United Kingdom
+ORD00670,MUG-01,Stoneware mug,3,2026-09-28 12:30,12.0,CU167,United Kingdom
+ORD00670,INF-01,Steel infuser,3,2026-09-28 12:30,4.5,CU167,United Kingdom
+ORD00670,GFT-01,Tea gift box,2,2026-09-28 12:30,32.0,CU167,United Kingdom
+ORD00671,INF-01,Steel infuser,2,2026-09-28 11:59,4.5,CU219,United Kingdom
+ORD00671,MUG-02,Travel mug,2,2026-09-28 11:59,18.5,CU219,United Kingdom
+R00671,MUG-02,Travel mug,-2,2026-09-30 11:59,18.5,CU219,United Kingdom
+ORD00672,TEA-02,Green sencha 100g,1,2026-09-28 11:18,7.2,CU259,France
+ORD00672,POT-01,Glass teapot 1L,2,2026-09-28 11:18,24.0,CU259,France
+ORD00673,GFT-01,Tea gift box,1,2026-09-28 12:49,32.0,CU256,United Kingdom
+ORD00673,MUG-02,Travel mug,1,2026-09-28 12:49,18.5,CU256,United Kingdom
+ORD00673,CAD-01,Tin caddy,2,2026-09-28 12:49,9.0,CU256,United Kingdom
+ORD00674,INF-01,Steel infuser,2,2026-09-28 09:34,4.5,CU111,Ireland
+ORD00674,POT-01,Glass teapot 1L,2,2026-09-28 09:34,24.0,CU111,Ireland
+ORD00674,MUG-02,Travel mug,2,2026-09-28 09:34,18.5,CU111,Ireland
+ORD00675,TEA-01,Earl Grey loose tea 100g,1,2026-09-28 19:24,6.5,CU121,Ireland
+ORD00676,INF-01,Steel infuser,3,2026-09-28 09:10,4.5,CU232,United Kingdom
+ORD00676,CAD-01,Tin caddy,1,2026-09-28 09:10,9.0,CU232,United Kingdom
+ORD00676,GFT-01,Tea gift box,3,2026-09-28 09:10,32.0,CU232,United Kingdom
+ORD00677,CAD-01,Tin caddy,2,2026-09-28 09:44,9.0,CU206,United Kingdom
+ORD00677,MUG-02,Travel mug,3,2026-09-28 09:44,18.5,CU206,United Kingdom
+ORD00677,MUG-01,Stoneware mug,3,2026-09-28 09:44,12.0,CU206,United Kingdom
+ORD00678,TEA-01,Earl Grey loose tea 100g,1,2026-09-28 14:34,6.5,CU118,United Kingdom
+ORD00678,GFT-01,Tea gift box,1,2026-09-28 14:34,32.0,CU118,United Kingdom
+ORD00679,POT-01,Glass teapot 1L,3,2026-09-28 18:48,24.0,CU107,United Kingdom
+ORD00679,CAD-01,Tin caddy,1,2026-09-28 18:48,9.0,CU107,United Kingdom
+ORD00679,MUG-01,Stoneware mug,2,2026-09-28 18:48,12.0,CU107,United Kingdom
+ORD00680,GFT-01,Tea gift box,2,2026-09-28 13:00,32.0,CU146,United Kingdom
+ORD00680,MUG-02,Travel mug,3,2026-09-28 13:00,18.5,CU146,United Kingdom
+ORD00680,INF-01,Steel infuser,3,2026-09-28 13:00,4.5,CU146,United Kingdom

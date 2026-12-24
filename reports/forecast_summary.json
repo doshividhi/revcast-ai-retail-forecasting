@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-24T23:52:32",
+  "client": "uk-online-retail",
+  "revenue": {
+    "champion": "LightGBM",
+    "backtest": {
+      "LightGBM": {
+        "wape": 0.2894,
+        "mase": 0.8751,
+        "total_error": 0.0741,
+        "bias": -0.0456,
+        "coverage": 0.8036
+      },
+      "Ensemble": {
+        "wape": 0.2932,
+        "mase": 0.9187,
+        "total_error": 0.058,
+        "bias": -0.0562,
+        "coverage": 0.7976
+      },
+      "Prophet": {
+        "wape": 0.309,
+        "mase": 0.9735,
+        "total_error": 0.0867,
+        "bias": -0.0573,
+        "coverage": 0.7202
+      },
+      "AutoARIMA": {
+        "wape": 0.3137,
+        "mase": 1.0002,
+        "total_error": 0.1404,
+        "bias": -0.1404,
+        "coverage": 0.8095
+      },
+      "AutoETS": {
+        "wape": 0.3205,
+        "mase": 1.0245,
+        "total_error": 0.0965,
+        "bias": -0.0656,
+        "coverage": 0.869
+      },
+      "Seasonal naive": {
+        "wape": 0.4037,
+        "mase": 1.2341,
+        "total_error": 0.1031,
+        "bias": -0.061,
+        "coverage": 0.9226
+      }
+    },
+    "windows": [
+      "2011-06-25",
+      "2011-07-23",
+      "2011-08-20",
+      "2011-09-17",
+      "2011-10-15",
+      "2011-11-12"
+    ],
+    "next_28_days_total": 463379.58
+  },
+  "demand": {
+    "best_model": "TSB",
+    "products_backtested": 754,
+    "new_products_skipped": 82,
+    "backtest": {
+      "TSB": {
+        "wape_all": 0.6019,
+        "bias": -0.1785,
+        "wape_X": 0.3397,
+        "wape_Y": 0.4955,
+        "wape_Z": 0.7391
+      },
+      "LightGBM (global)": {
+        "wape_all": 0.607,
+        "bias": -0.0815,
+        "wape_X": 0.3241,
+        "wape_Y": 0.5057,
+        "wape_Z": 0.7402
+      },
+      "AutoETS": {
+        "wape_all": 0.6139,
+        "bias": -0.1309,
+        "wape_X": 0.373,
+        "wape_Y": 0.4982,
+        "wape_Z": 0.7598
+      },
+      "4-week average": {
+        "wape_all": 0.6161,
+        "bias": -0.14,
+        "wape_X": 0.3503,
+        "wape_Y": 0.5131,
+        "wape_Z": 0.7499
+      },
+      "Croston": {
+        "wape_all": 0.63,
+        "bias": -0.2169,
+        "wape_X": 0.3387,
+        "wape_Y": 0.4963,
+        "wape_Z": 0.7995
+      },
+      "Naive": {
+        "wape_all": 0.7328,
+        "bias": -0.0362,
+        "wape_X": 0.4207,
+        "wape_Y": 0.6501,
+        "wape_Z": 0.848
+      }
+    },
+    "safety_stock": {
+      "target_service": 0.95,
+      "lead_time_weeks": 2,
+      "products": 754,
+      "classic": {
+        "safety_stock_value_gbp": 389275,
+        "service_achieved": 0.86
+      },
+      "forecast_based": {
+        "safety_stock_value_gbp": 365789,
+        "service_achieved": 0.848
+      }
+    }
+  },
+  "registry": {
+    "run_id": "2775dcb9bf124e4cb4cb53ce28782a7f",
+    "version": 1
+  }
+}

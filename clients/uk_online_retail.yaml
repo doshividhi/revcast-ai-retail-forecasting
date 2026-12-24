@@ -1,0 +1,21 @@
+# How to read one client's sales export. To onboard a new client, copy this file and
+# change the mapping: no code changes needed (see README, "Onboarding a new dataset").
+name: uk-online-retail
+description: UK online gift retailer, Dec 2009 - Dec 2011 (UCI Online Retail II, CC0)
+source:
+  path: data/raw/online_retail_ii.parquet
+  format: parquet          # parquet | csv
+columns:                   # canonical name: column in the client's file
+  invoice: Invoice
+  sku: StockCode
+  description: Description
+  quantity: Quantity
+  timestamp: InvoiceDate
+  unit_price: Price
+  customer: CustomerID
+  country: Country
+rules:
+  currency: GBP
+  cancellation_prefix: "C"           # invoices starting with this undo an earlier order
+  product_sku_regex: "^[0-9]{5}"     # anything else is postage, fees or adjustments
+  closed_weekdays: [5]               # 0 = Monday ... 5 = Saturday

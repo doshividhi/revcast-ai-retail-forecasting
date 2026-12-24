@@ -1,0 +1,33 @@
+# docker compose up --build
+#   API + Swagger docs  http://localhost:8000/docs
+#   MLflow experiments  http://localhost:5000
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      REVCAST_MLFLOW_DIR: /app/mlflow-store
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}   # optional, only for /ask
+    volumes:
+      - data:/app/data
+      - mlflow:/app/mlflow-store
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      start_period: 300s
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v3.19.0
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////app/mlflow-store/mlflow.db
+    ports: ["5000:5000"]
+    volumes:
+      - mlflow:/app/mlflow-store   # same path as in the api container, so artifact paths match
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  data:
+  mlflow:

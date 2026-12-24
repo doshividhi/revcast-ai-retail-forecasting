@@ -1,0 +1,22 @@
+# Example of onboarding a second business: a small tea shop's CSV export with its own column
+# names and its own refund convention. The data is SYNTHETIC (examples/sample_shop/orders.csv)
+# and only 3 months long, so it supports the warehouse, analytics and API, not the forecasts.
+name: sample-shop
+description: Synthetic tea shop export, Jul - Sep 2026 (made up, for the onboarding demo)
+source:
+  path: examples/sample_shop/orders.csv
+  format: csv
+columns:
+  invoice: order_id
+  sku: product_code
+  description: product_name
+  quantity: qty
+  timestamp: ordered_at
+  unit_price: price_each
+  customer: customer_ref
+  country: ship_country
+rules:
+  currency: GBP
+  cancellation_prefix: "R"            # refunds are order ids starting with R
+  product_sku_regex: "^[A-Z]{3}-[0-9]{2}$"
+  closed_weekdays: [6]                # closed on Sundays
