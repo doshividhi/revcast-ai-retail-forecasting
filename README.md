@@ -1,6 +1,6 @@
 # revcast: revenue forecasting and demand planning for retail
 
-[![CI](https://github.com/doshividhi/Revenue-Forecasting-Demand-Volatility-Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/doshividhi/Revenue-Forecasting-Demand-Volatility-Analysis/actions/workflows/ci.yml)
+[![CI](https://github.com/doshividhi/revcast-ai-retail-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/doshividhi/revcast-ai-retail-forecasting/actions/workflows/ci.yml)
 
 A retailer's sales export goes in. Out come a clean warehouse, the analysis behind it,
 backtested forecasts for revenue and for each product, a reorder plan, a REST API and an AI
@@ -81,8 +81,8 @@ flowchart LR
 ## Run it
 
 ```bash
-git clone https://github.com/doshividhi/Revenue-Forecasting-Demand-Volatility-Analysis.git
-cd Revenue-Forecasting-Demand-Volatility-Analysis
+git clone https://github.com/doshividhi/revcast-ai-retail-forecasting.git
+cd revcast-ai-retail-forecasting
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
