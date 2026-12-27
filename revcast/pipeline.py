@@ -30,7 +30,7 @@ from .forecasting import demand, revenue
 
 log = logging.getLogger("revcast")
 MLFLOW_DIR = Path(os.getenv("REVCAST_MLFLOW_DIR", ROOT / "mlflow-store"))
-TRACKING_URI = f"sqlite:///{MLFLOW_DIR / 'mlflow.db'}"
+TRACKING_URI = f"sqlite:///{(MLFLOW_DIR / 'mlflow.db').as_posix()}"  # forward slashes, also on Windows
 REGISTERED = "revenue_forecaster"
 CHAMPION_CANDIDATES = ("LightGBM", "Ensemble", "Prophet", "AutoETS")
 # A year for the 364-day lag and yearly seasonality, plus the 6 backtest windows of 28 days.
