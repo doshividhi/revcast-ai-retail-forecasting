@@ -11,15 +11,19 @@ import logging
 import time
 from datetime import date
 from functools import lru_cache
+from pathlib import Path
 from typing import Literal
 
 import duckdb
 import pandas as pd
 from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from . import analytics
 from .config import REPORTS, WAREHOUSE
+
+STATIC = Path(__file__).resolve().parent / "static"
 
 log = logging.getLogger("revcast.api")
 app = FastAPI(
@@ -189,3 +193,23 @@ def ask(q: Question) -> dict:
         return answer(q.question)
     except CopilotUnavailable as e:
         raise HTTPException(503, str(e)) from e
+
+
+@app.get("/copilot/eval", tags=["copilot"])
+def copilot_eval() -> dict:
+    """Scores from the latest `revcast eval` run (accuracy and safety)."""
+    path = REPORTS / "copilot_eval.json"
+    if not path.exists():
+        raise HTTPException(404, "No eval yet. Run `revcast eval` with GOOGLE_API_KEY set.")
+    s = json.loads(path.read_text())
+    return {
+        "accuracy": s["accuracy"],
+        "safety": s["safety"],
+        "results": [{k: r[k] for k in ("id", "kind", "passed", "question", "tools")} for r in s["results"]],
+    }
+
+
+@app.get("/chat", include_in_schema=False)
+def chat_page() -> FileResponse:
+    """A small chat page for the copilot: open http://localhost:8000/chat"""
+    return FileResponse(STATIC / "chat.html")

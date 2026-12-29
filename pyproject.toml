@@ -44,7 +44,7 @@ revcast = "revcast.cli:app"
 include = ["revcast*"]
 
 [tool.setuptools.package-data]
-revcast = ["sql/*.sql"]
+revcast = ["sql/*.sql", "static/*.html"]
 
 [tool.ruff]
 line-length = 120

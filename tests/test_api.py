@@ -48,3 +48,12 @@ def test_forecast_endpoints_explain_what_to_run(client):
 def test_ask_without_key_is_503(client):
     r = client.post("/ask", json={"question": "What was revenue in September?"})
     assert r.status_code == 503
+
+
+def test_chat_page_is_served(client):
+    r = client.get("/chat")
+    assert r.status_code == 200 and "AI Copilot" in r.text
+
+
+def test_copilot_eval_missing_is_404(client):
+    assert client.get("/copilot/eval").status_code == 404

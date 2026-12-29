@@ -107,6 +107,7 @@ Or with Docker: `docker compose up --build` (API on :8000, MLflow on :5000).
 | `GET /forecast/backtest` | every model's test scores |
 | `GET /inventory?sku=23084` | 4-week demand, safety stock and reorder point for a product |
 | `POST /ask` | the copilot |
+| `GET /chat` | a chat page for the copilot in your browser |
 
 ```bash
 curl "localhost:8000/kpis?start=2011-11-01&end=2011-11-30"
@@ -119,6 +120,7 @@ curl "localhost:8000/kpis?start=2011-11-01&end=2011-11-30"
 cp .env.example .env        # add a free Gemini key from aistudio.google.com
 export GOOGLE_API_KEY=...
 revcast ask "How much did we make last month and how does it compare with October?"
+revcast serve               # then chat with it at http://localhost:8000/chat
 revcast eval                # scores it on 13 questions, writes reports/copilot_eval.json
 ```
 
