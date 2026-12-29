@@ -246,6 +246,7 @@ def _inventory_plan(next4: pd.DataFrame, stock: pd.DataFrame, segments: pd.DataF
     plan["stock_value_at_reorder_gbp"] = (plan["reorder_point_units"] * plan["price"]).round(2)
     plan = plan.rename(columns={"unique_id": "sku"}).drop(columns="ss_forecast")
     plan["forecast_4w"] = plan["forecast_4w"].round(1)
+    plan["price"] = plan["price"].round(2)
     return plan[
         [
             "sku",
